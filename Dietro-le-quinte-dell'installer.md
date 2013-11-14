@@ -12,7 +12,7 @@ Dopodiché i passi sono i seguenti:
  * acquisisce l'ID [OpenWeatherMap](http://openweathermap.org/) (per il meteo locale senza la Stazione o per l'invio dei dati in caso di Stazione): http://openweathermap.org/data/2.1/find/name?name=CITY
  * acquisisce la quota di altitudine: http://www.earthtools.org/height/LAT/LON
 6. Una volta che l'utente ha compilato tutti i campi necessari parte l'installazione vera e propria, i valori del modulo vengono cifrati via RSA e inviati al parser che:
- * crea il file "config.ini";
+ * crea il file `config.ini`
  * crea il file nascosto `.db.conf` (dati per la connessione al database in caso si abbia la Stazione Meteo)
  * crea un cronjob per la scansione ciclica dei files (ogni 6 ore). In ogni caso crea un file `crontab` da cui si può copiare il cronjob.
  * avvia lo scanning e una volta terminato ricarica la pagina.
