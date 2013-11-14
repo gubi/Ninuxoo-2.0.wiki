@@ -1,2 +1,2 @@
-<small>[This Wiki in English](en:Home)</small>
+<small>[This Wiki in English](en/Home)</small>
 ***
