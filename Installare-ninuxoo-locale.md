@@ -8,7 +8,7 @@ Vi sono 2 modi quindi per installare la versione Locale di Ninuxoo: attraverso l
 
 ### Installazione automatizzata
 Semplicemente, basta richiamare la Pagina Principale dal proprio browser: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
-Per maggiori informazioni è possibile consultare la pagina "[l'installer dietro le quinte](Dietro le quinte dell'installer).
+Per maggiori informazioni è possibile consultare la pagina relativa all'[installer dietro le quinte](Dietro le quinte dell'installer).
 
 ### Installazione manuale
 1. Generare una chiave RSA per far sì che tutte le comunicazioni asincrone vengano opportunamente cifrate:
