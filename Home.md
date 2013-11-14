@@ -1,1 +1,2 @@
-Welcome to the Ninuxoo-Semantic-Decentralized wiki!
+<small>[This Wiki in English](en:Home)</small>
+***
