@@ -1,3 +1,5 @@
+<small>[This Wiki in Italian](./wiki/Home)</small>
+***
 # Semantic Decentralized Ninuxoo
 ![Ninuxoo claim](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png)
 
