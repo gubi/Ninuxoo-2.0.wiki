@@ -1,5 +1,26 @@
 ***
-Per prima cosa abbiamo bisogno di scaricare e scompattare i sorgenti di questo repository:
+## Dipendenze
+Questo applicativo richiede:
+##### Hardware
+* Un NAS
+
+oppure
+
+* Un device ARM che lo controlla (NAS montato in maniera permanente)
+
+oppure
+
+* un device ARM con Hard Disk capiente collegato
+
+##### Software
+* Condivisione SAMBA opportunamente configurata (almeno una directory in share)
+* Server Apache installato
+* PHP 5.3 o superiore installato
+* OpenSSL installato
+
+****
+### Prerequisito
+Per prima cosa è necessario scaricare e scompattare i sorgenti di questo repository:
 ```shell
 $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git
 ```
