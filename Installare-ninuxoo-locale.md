@@ -3,17 +3,12 @@
 Questo applicativo richiede:
 ##### Hardware
 <table style="width: 100%;">
+<tr><td><center><strong>NAS</strong></center></td><td rowspan="3"><center><small>oppure</small></center></td><td><center><strong>NAS + ARM</strong></center></td></td><td rowspan="3"><center><small>oppure</small></center></td><td><center><strong>ARM + HDD</strong></center></td></td></tr>
 <tr><td width="150"><br /><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/mainframe_64.png" alt="1 NAS" /></center><br /></td>
-<td rowspan="2">
-<center><small>oppure</small></center>
-</td>
 <td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/NAS_ARM.png" alt="NAS + ARM" /></center></td>
-<td rowspan="2">
-<center><small>oppure</small></center>
-</td>
 <td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ARM_HDD.png" alt="ARM + HDD" /></center></td>
 <tr>
-<td><center><strong>Un NAS</strong></center></td><td><center><strong>Un device ARM che lo controlla</strong><br />(NAS montato in maniera permanente)</center></td><td><center><strong>Un device ARM con<br />Hard Disk capiente collegato</strong></center></td></tr>
+<td><small>Un NAS singolo</small></td><td><small>Un device ARM che controlla il NAS<br />(NAS montato in maniera permanente)</small></td><td><small>Un device ARM con<br />Hard Disk capiente collegato</small></td></tr>
 </table>
 
 ##### Software
@@ -29,7 +24,7 @@ Per prima cosa è necessario scaricare e scompattare i sorgenti di questo reposi
 $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git
 ```
 
-Vi sono 2 modi quindi per installare la versione Locale di Ninuxoo: attraverso l'installer o manualmente.
+Vi sono 2 modi quindi per installare la versione locale di Ninuxoo: attraverso l'installer o manualmente.
 
 ### Installazione automatizzata
 Semplicemente, basta richiamare la Pagina Principale dal proprio browser: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
