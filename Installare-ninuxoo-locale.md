@@ -55,7 +55,7 @@ oppure via browser: [http://LOCALHOST/scan.php](http://LOCALHOST/scan.php)
 Questo script controlla le condivisioni SAMBA specificate nel file `config.ini`, quindi avvia una scansione ricorsiva e salva il listato nella directory `API`, con il percorso indicato anch'esso nel file `config.ini`.
 
 ### Configurazione del crontab
-**Nota**: questo passo è necessario principalmente per chi ha scelto l'installazione manuale.<br />
+Questo passo è necessario principalmente per chi ha scelto l'installazione manuale.<br />
 Tuttavia, poiché l'installazione automatizzata non gode dei permessi di root, potrebbe essere comunque necessaria la creazione manuale del seguente cronjob:
 ```shell
 $ crontab -e
