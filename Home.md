@@ -20,6 +20,13 @@ Seguendo questo principio, i Server locali scansionano ognuno le proprie directo
 Naturalmente, i proprietari dei NAS decentralizzati sono incentivati anche dal fatto che, in fin dei conti, si tratta pur sempre di un Motore di Ricerca "personale", oltre che un pretesto per ospitare servizi molto utili, quali l'interfaccia Meteo.<br />
 Quest'ultima funziona anche se non si è dotati di una Stazione Meteo vera e propria poiché acquisisce i dati dal servizio [OpenWeatherMap](http://openweathermap.org/).
 
+La versione 1.0 di questo applicativo prevedeva solamente un'interfaccia con acquisizione semplice dei dati (non-semantica).
+
+### Interfaccia Meteo
+L'interfaccia Meteo non è necessaria ai fini del funzionamento di Ninuxoo, tuttavia è un servizio molto utile, che può rivelarsi uno strumento d'oro in casi in cui:
+* Si vuole comprendere con misurazione scientifica il motivo per cui il nodo è caduto (anche nel senso _fisico_ del termine)
+* Nel caso in cui si dispone di una Stazione Meteorologica, si vuole fornire una scusante valida in casi di vicinato particolarmente insofferente (_si inviano i dati al [Servizio Meteorologico Nazionale](http://www.meteonetwork.it/)_)
+
 ### Installazione e configurazione
 Consultare la pagina: [[Installare Ninuxoo Locale]]
 
