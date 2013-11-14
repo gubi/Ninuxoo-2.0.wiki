@@ -7,7 +7,7 @@ $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git
 Vi sono 2 modi quindi per installare la versione Locale di Ninuxoo: attraverso l'installer o manualmente.
 
 ### Installazione automatizzata
-Semplicemente, basta richiamare la Pagina principale dal proprio browser: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
+Semplicemente, basta richiamare la Pagina Principale dal proprio browser: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
 Per maggiori informazioni è possibile consultare la pagina "[l'installer dietro le quinte](Dietro le quinte dell'installer).
 
 ### Installazione manuale
