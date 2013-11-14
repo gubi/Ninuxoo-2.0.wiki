@@ -1,6 +1,6 @@
 ***
 Per prima cosa abbiamo bisogno di scaricare e scompattare i sorgenti di questo repository:
-```bash
+```shell
 $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git
 ```
 
