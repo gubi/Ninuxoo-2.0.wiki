@@ -2,15 +2,19 @@
 ## Dipendenze
 Questo applicativo richiede:
 ##### Hardware
-* Un NAS
-
-oppure
-
-* Un device ARM che lo controlla (NAS montato in maniera permanente)
-
-oppure
-
-* un device ARM con Hard Disk capiente collegato
+<table style="width: 100%;">
+<tr><td width="150"><br /><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/mainframe_64.png" alt="1 NAS" /></center><br /></td>
+<td rowspan="2">
+<center><small>oppure</small></center>
+</td>
+<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/NAS_ARM.png" alt="NAS + ARM" /></center></td>
+<td rowspan="2">
+<center><small>oppure</small></center>
+</td>
+<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ARM_HDD.png" alt="ARM + HDD" /></center></td>
+<tr>
+<td><center><strong>Un NAS</strong></center></td><td><center><strong>Un device ARM che lo controlla</strong><br />(NAS montato in maniera permanente)</center></td><td><center><strong>Un device ARM con<br />Hard Disk capiente collegato</strong></center></td></tr>
+</table>
 
 ##### Software
 * Condivisione SAMBA opportunamente configurata (almeno una directory in share)
