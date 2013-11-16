@@ -23,7 +23,7 @@ Quest'ultima funziona anche se non si è dotati di una Stazione Meteo vera e pro
 La versione 1.0 di questo applicativo prevedeva solamente un'interfaccia con acquisizione semplice dei dati (non-semantica).
 
 #### API
-Per poter scambiare dati con altre versioni di Ninuxoo è stato implementato il meccanismo dei token.
+Per poter scambiare dati con altre versioni di Ninuxoo è stato implementato il meccanismo dei token.<br />
 Per maggiori informazioni visita la pagina [[Tokens e processo di scambio chiavi tra device]]
 
 ### Interfaccia Meteo
