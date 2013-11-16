@@ -21,3 +21,5 @@ Lo scambio avviene quindi in 2 fasi, in cui vengono stabilite 3 connessioni:
 
 A questo punto tra i device potranno avere luogo comunicazioni, quali ad esempio una richiesta di ricerca locale.<br />
 Ogni richiesta di API deve essere fornita con il token del richiedente, che viene confrontata tra i files *trusted*; in caso negativo la richiesta viene rigettata: è necessario fare prima amicizia!
+
+***
