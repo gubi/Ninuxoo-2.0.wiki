@@ -24,7 +24,7 @@ La versione 1.0 di questo applicativo prevedeva solamente un'interfaccia con acq
 
 #### API
 Per poter scambiare dati con altre versioni di Ninuxoo è stato implementato il meccanismo dei token.<br />
-Per maggiori informazioni visita la pagina [[Tokens e processo di scambio chiavi tra device]]
+Per maggiori informazioni vedi [[Tokens e processo di scambio chiavi tra device]]
 
 ### Interfaccia Meteo
 L'interfaccia Meteo non è necessaria ai fini del funzionamento di Ninuxoo, tuttavia è un servizio molto utile, che può rivelarsi uno strumento d'oro in casi in cui:
