@@ -25,7 +25,7 @@ $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git
 ```
 oppure
 ```shell
-$git clone https://github.com/gubi/Ninuxoo-Semantic-Decentralized.git
+$ git clone https://github.com/gubi/Ninuxoo-Semantic-Decentralized.git
 ```
 
 Vi sono 2 modi quindi per installare la versione locale di Ninuxoo: attraverso l'installer o manualmente.
