@@ -27,6 +27,6 @@ Ogni richiesta di API deve essere sempre fornita con il token del richiedente, c
 
 ## Possibili implementazioni future (bozza)
 * È in fase di ragionamento una soluzione per poter avviare dei cicli di "sincronizzazione" automatizzata, dietro indicazione degli utenti attraverso crittografia PGP. Ogni referente di un NAS avrà così la propria cerchia di conoscenti coi quali condividere le directory di ricerca, per mezzo di [questo script](https://github.com/ninuxorg/ninuxoo/blob/master/scripts/ninuxoo_shares_update.sh), che in altre parole, ingloba le condivisioni SAMBA remote tra le proprie, oppure, facendo semplicemente un *merge* dei risultati delle ricerche (che in caso punteranno ad un host remoto).
-* Si vuole tentare di eliminare SAMBA perché troppo poco sicuro. Questo sarebbe possibile grazie a [questo script](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/shared.php) che "ri-spara" i files situati una directory locale via http.<br />Un'altra scuola di pensiero è invece quella di mantenere SAMBA ma montarlo come se fosse una directory locale.<br />La questione è aperta e da ragionare...
+* Si vuole tentare di eliminare SAMBA perché troppo poco sicuro. Questo sarebbe possibile grazie a [questo script](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/shared.php) che "ri-spara" i files situati in una directory locale via http.<br />Un'altra scuola di pensiero è invece quella di mantenere SAMBA ma montarlo come se fosse una directory locale.<br />La questione è aperta e da ragionare...
 
 ***
