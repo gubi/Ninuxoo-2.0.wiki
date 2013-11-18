@@ -18,7 +18,7 @@ Molti NAS hanno preinstallato un software Server, il ché li rende attivi e ragg
 Questo fattore può già risolvere un grande problema: la scansione dei files.<br />
 Perciò, perché non lasciare che si occupino di questo compito altrimenti stressante?
 
-Seguendo questo principio, i Server locali scansionano ognuno le proprie directory condivise, quindi ne possono esportare una lista ad albero nella directory [`API`](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/API), così facendo al Server Principale non resta altro che caricare e interpretare un semplice file di testo: basta ricorsività remote!<br />
+Seguendo questo principio, i Server locali scansionano ognuno le proprie directory condivise, quindi ne esportano una lista ad albero nella directory [`API`](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/API), così facendo al Server Principale non resta altro che caricare e interpretare un semplice file di testo: basta ricorsività remote!<br />
 Naturalmente, i proprietari dei NAS decentralizzati sono incentivati dal fatto chehanno a disposizione un Motore di Ricerca locale, oltre che un pretesto per ospitare servizi molto utili e implementabili, quali l'interfaccia Meteo, pagine personalizzate e altri plugin in corso di implementazione.
 
 ***
