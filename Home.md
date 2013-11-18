@@ -35,7 +35,7 @@ Bisogna evidenziare, che l'interfaccia Meteo funziona anche se non si è dotati 
 Ogni NAS può fornire servizi principalmente ad altri NAS che però devono fornire la propria token.<br />
 Per maggiori informazioni vedi [[Tokens e processo di scambio chiavi tra device]].
 
-
+***
 ## Installazione e configurazione
 Consultare la pagina: [[Installare Ninuxoo Locale]]
 
