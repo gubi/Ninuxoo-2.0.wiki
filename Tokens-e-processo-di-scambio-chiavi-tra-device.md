@@ -11,16 +11,22 @@ Possiamo paragonare il tutto a due persone che si conoscono e scambiano il numer
 
 Lo scambio avviene quindi in 3 fasi:
 
- 1. **La macchina B comunica ad A di voler fare amicizia** *(dà il proprio numero di telefono)*<br />Per fare questo deve trasmettere la sua chiave pubblica ad A.<br />I dati vengono cifrati 2 volte con Blowfish: il primo livello contiene la data di inoltro, il secondo la chiave vera e propria.
- 2. **A accetta e in cambio fornisce la propria chiave pubblica e un token per B** *(fa uno squillo, dando implicitamente il proprio numero)*<br />I dati vengono cifrati con la chiave pubblica appena fornita da B.<br />A aggiunge B fra i suoi *trusted* in forma di "knower" (conoscente) perché la sua identità deve essere ancora verificata.
- 3. **B risponde con la sua chiave pubblica e il token per A** *(conferma che il numero di telefono è il suo)*<br />I dati vengono decifrati con la chiave privata di B.<br />B reinvia ad A la propria chiave pubblica appena fornita e decifrata da A.<br />B aggiunge A fra i suoi *trusted*.
+ 1. **La macchina B comunica ad A di voler fare amicizia** *(dà il proprio numero di telefono)*<br />Per fare questo deve trasmettere la sua chiave pubblica ad **A**.<br />I dati vengono cifrati 2 volte con Blowfish: il primo livello contiene la data di inoltro, il secondo la chiave vera e propria.
+ 2. **A accetta e in cambio fornisce la propria chiave pubblica e un token per B** *(fa uno squillo, dando implicitamente il proprio numero)*<br />I dati vengono cifrati con la chiave pubblica appena fornita da **B**.<br />**A** aggiunge **B** fra i suoi *trusted* in forma di "knower" (conoscente) perché la sua identità deve essere ancora verificata.
+ 3. **B risponde con la sua chiave pubblica e il token per A** *(conferma che il numero di telefono è il suo)*<br />I dati vengono decifrati con la chiave privata di **B**.<br />**B** reinvia ad **A** la propria chiave pubblica appena fornita e decifrata da **A**.<br />**B** aggiunge **A** fra i suoi *trusted*.
 
-A questo punto, A riceve la chiave pubblicata di B, decifrata per mezzo della propria chiave privata. Una volta confrontata con la precedente, A marca B come *trusted* in via definitiva ("D'accordo, salvo il numero")<br />B si è autenticato e quindi può entrare a far parte delle cerchie di A.
+A questo punto, **A** riceve la chiave pubblica di **B**, decifrata per mezzo della propria chiave privata. Una volta confrontata con la precedente, **A** aggiunge **B** alle proprie cerchie, marcandolo come *trusted* in via definitiva (equivalente di: "D'accordo, salvo il numero").
 
-In questo modo sia A che B hanno a disosizione la chiave pubblica RSA e un token (generato dalla chiave) dell'altro.<br />
+In questo modo sia **A** che **B** hanno a disposizione la reciproca chiave pubblica RSA e il relativo token generato dalla chiave.<br />
 I device potranno così comunicare, ad esempio per una richiesta di ricerca locale.<br />
-Ogni richiesta di API deve essere fornita con il token del richiedente, che viene confrontata tra i files *trusted*; in caso negativo la richiesta viene rigettata: è necessario fare prima amicizia!
+Ogni richiesta di API deve essere sempre fornita con il token del richiedente, che deve riesedere nel database *trusted* del ricevente; in caso negativo la richiesta viene rigettata perché è necessario fare prima "amicizia".
 
-Il processo di scambio chiavi, su illustrato ha scadenza temporale e deve avvenire entro 1 minuto.<br />In caso contrario il ciclo deve reiniziare daccapo. 
+### Note aggiuntive
+* Dalla prima richiesta, seguendo per tutte le altre, viene inoltrata la data della prima richiesta, perché successivamente, ad ogni step e cifratura/decifratura, ne viene conteggiato il tempo trascorso: tutto il processo deve durare 1 minuto, termine dopo il quale sarà necessario ripetere l'operazione dal rincipio.<br />Questo limite temporale è necessario per scoraggiare ogni forma di *cracking*, che comunque dovrebbe fare poi i conti con le chiavi di cifratura private.
+* Già dal primo step, **A** effettua comunque un controllo dell'esistenza del token e della chiave sul proprio database. In tal caso il ciclo si conclude al passo 2.
+
+## Possibili implementazioni future (bozza)
+* È in fase di ragionamento una soluzione per poter avviare dei cicli di "sincronizzazione" automatizzata, dietro indicazione degli utenti attraverso crittografia PGP. Ogni referente di un NAS avrà così la propria cerchia di conoscenti coi quali condividere le directory di ricerca, per mezzo di [questo script](https://github.com/ninuxorg/ninuxoo/blob/master/scripts/ninuxoo_shares_update.sh), che in altre parole, ingloba le condivisioni SAMBA remote tra le proprie, oppure, facendo semplicemente un *merge* dei risultati delle ricerche (che in caso punteranno ad un host remoto).
+* Si vuole tentare di eliminare SAMBA perché troppo poco sicuro. Questo sarebbe possibile grazie a [questo script](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/shared.php) che "ri-spara" i files situati una directory locale via http.<br />Un'altra scuola di pensiero è invece quella di mantenere SAMBA ma montarlo come se fosse una directory locale.<br />La questione è aperta e da ragionare...
 
 ***
