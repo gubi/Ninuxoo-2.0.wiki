@@ -12,7 +12,7 @@ Questo repository è un primo approccio verso la decentralizzazione necessaria a
 
 Per maggiori informazioni, consultare la relativa [pagina delle releases](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/releases)
 
-
+***
 ### Princìpi di funzionamento
 Molti NAS hanno preinstallato un software Server, il ché li rende attivi e raggiungibili attraverso un browser qualunque presso il loro indirizzo IP.<br />
 Questo fattore può già risolvere un grande problema: la scansione dei files.<br />
@@ -21,6 +21,8 @@ Perciò, perché non lasciare che si occupino di questo compito altrimenti stres
 Seguendo questo principio, i Server locali scansionano ognuno le proprie directory condivise, quindi ne possono esportare una lista ad albero nella directory [`API`](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/API), così facendo al Server Principale non resta altro che caricare e interpretare un semplice file di testo: basta ricorsività remote!<br />
 Naturalmente, i proprietari dei NAS decentralizzati sono incentivati dal fatto chehanno a disposizione un Motore di Ricerca locale, oltre che un pretesto per ospitare servizi molto utili e implementabili, quali l'interfaccia Meteo, pagine personalizzate e altri plugin in corso di implementazione.
 
+***
+### Componenti aggiuntivi
 #### Interfaccia Meteo
 L'interfaccia Meteo non è necessaria ai fini del funzionamento di Ninuxoo, tuttavia è un servizio molto utile, che può rivelarsi uno strumento d'oro in casi in cui:
 * Si vuole comprendere con misurazione scientifica il motivo per cui il nodo è caduto (a volte accade anche nel senso _fisico_ del termine)
@@ -28,12 +30,15 @@ L'interfaccia Meteo non è necessaria ai fini del funzionamento di Ninuxoo, tutt
 
 Bisogna evidenziare, che l'interfaccia Meteo funziona anche se non si è dotati di una Stazione Meteo vera e propria poiché acquisisce i dati dal servizio [OpenWeatherMap](http://openweathermap.org/).
 
+***
 ### API
 Ogni NAS può fornire servizi principalmente ad altri NAS che però devono fornire la propria token.<br />
 Per maggiori informazioni vedi [[Tokens e processo di scambio chiavi tra device]].
 
-### Installazione e configurazione
+
+## Installazione e configurazione
 Consultare la pagina: [[Installare Ninuxoo Locale]]
+
 
 ## Licenza
 Questo è un Progetto Open Source.<br />
