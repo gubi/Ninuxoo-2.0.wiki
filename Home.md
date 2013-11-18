@@ -10,6 +10,8 @@ Questo lo rende molto utile ma molto dispendioso in termini di risorse impiegate
 Inoltre l'utente non ha la possibilità - al di là della semplice condivisione SAMBA - di poter scegliere cosa condividere globalmente, e infine, se il server principale su cui funziona Ninuxoo ha problemi tutto il servizio decade.<br />
 Questo repository è un primo approccio verso la decentralizzazione necessaria a risolvere questi problemi...
 
+Per maggiori informazioni, consultare la relativa [pagina delle releases](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/releases)
+
 
 ### Princìpi di funzionamento
 Molti NAS hanno preinstallato un software Server, il ché li rende attivi e raggiungibili attraverso un browser qualunque presso il loro indirizzo IP.<br />
@@ -25,9 +27,6 @@ L'interfaccia Meteo non è necessaria ai fini del funzionamento di Ninuxoo, tutt
 * Nel caso in cui si dispone di una Stazione Meteorologica, si vuole fornire una scusante valida in casi di vicinato particolarmente insofferente (_si inviano i dati al [Servizio Meteorologico Nazionale](http://www.meteonetwork.it/)_)
 
 Bisogna evidenziare, che l'interfaccia Meteo funziona anche se non si è dotati di una Stazione Meteo vera e propria poiché acquisisce i dati dal servizio [OpenWeatherMap](http://openweathermap.org/).
-
-### Differenze con le altre versioni
-Consultare la relativa pagina delle versioni (link...)
 
 ### API
 Ogni NAS può fornire servizi principalmente ad altri NAS che però devono fornire la propria token.<br />
