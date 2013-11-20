@@ -11,7 +11,7 @@ Firma X509 + Firma PEM + modulus + 'ID' + esponente
 -----END PUBLIC KEY----- 
 ```
 quindi le variabili sono:
-```
+```txt
 -----BEGIN PUBLIC KEY-----
 'MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A' . 'MIIBCgKCAQEA' . $modulus . 'ID' . $exponent
 -----END PUBLIC KEY----- 
