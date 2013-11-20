@@ -17,7 +17,8 @@ quindi le variabili sono:
 -----END PUBLIC KEY----- 
 ```
 
-Da questa configurazione viene estrapolato il token, che altro non è che la somma md5 del `$modulus` della chiave.
+Da questa configurazione viene estrapolato il token, che altro non è che la somma md5 del `$modulus` della chiave.<br />
+Quando si fa una query a un NAS, viene fatto un controllo della presenza del token nel database dei *trusted* e se presente viene abilitata la risposta.
 
 ## Facciamo amicizia?
 ![Grafico sistema di funzionamento](http://iod.io/share/ninuxoo_token_system.png)
