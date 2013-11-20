@@ -7,7 +7,7 @@ Grazie all'implementazione dei tokens è possibile mantenere un buon livello di 
 Le chiavi pubbliche RSA a 2048 bit sono strutturate in questo modo:
 ```txt
 -----BEGIN PUBLIC KEY-----
-Firma X509 + Firma PEM + modulus + 'ID' + esponente
+Firma X509 + Firma PEM + modulo + 'ID' + esponente
 -----END PUBLIC KEY----- 
 ```
 quindi le variabili sono:
