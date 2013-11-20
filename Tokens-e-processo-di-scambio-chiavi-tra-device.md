@@ -3,6 +3,22 @@ I tokens sono principalmente delle chiavi di controllo che indicano ai device se
 
 Grazie all'implementazione dei tokens è possibile mantenere un buon livello di privacy poiché implicano un complesso sistema di "amicizia" tra macchine, basato su scambio di chiavi [RSA](http://it.wikipedia.org/wiki/RSA) e cifratura [blowfish](http://it.wikipedia.org/wiki/Blowfish).
 
+## Composizione dei token
+Le chiavi pubbliche RSA a 2048 bit sono strutturate in questo modo:
+```
+-----BEGIN PUBLIC KEY-----
+Firma X509 + Firma PEM + modulus + 'ID' + esponente
+-----END PUBLIC KEY----- 
+```
+quindi le variabili sono:
+```
+-----BEGIN PUBLIC KEY-----
+'MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A' . 'MIIBCgKCAQEA' . $modulus . 'ID' . $exponent
+-----END PUBLIC KEY----- 
+```
+
+Da questa configurazione viene estrapolato il token, che altro non è che la somma md5 del `$modulus` della chiave.
+
 ## Facciamo amicizia?
 ![Grafico sistema di funzionamento](http://iod.io/share/ninuxoo_token_system.png)
 
