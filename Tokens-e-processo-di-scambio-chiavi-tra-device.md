@@ -3,7 +3,7 @@ I tokens sono principalmente delle chiavi di controllo che indicano ai device se
 
 Grazie all'implementazione dei tokens è possibile mantenere un buon livello di privacy poiché implicano un complesso sistema di "amicizia" tra macchine, basato su scambio di chiavi [RSA](http://it.wikipedia.org/wiki/RSA) e cifratura [blowfish](http://it.wikipedia.org/wiki/Blowfish).
 
-## Composizione dei token
+## Estrapolazione dei token
 Le chiavi pubbliche RSA a 2048 bit sono strutturate in questo modo:
 ```txt
 -----BEGIN PUBLIC KEY-----
