@@ -6,7 +6,7 @@
 
 ### Differenze con le altre versioni
 Ninuxoo è un Motore di Ricerca e di Indicizzazione originariamente creato da [Clauz](https://github.com/cl4u2) per la [Rete Comunitaria inux](https://github.com/ninuxorg), ed è sviluppato su un Server centrale che esplora la Wireless Community Network in cerca di NAS da scansionare.<br />
-Questo lo rende molto utile ma molto dispendioso in termini di risorse impiegate e non sostenibile quando la Rete inizia a contare molti nodi con NAS che devono essere scansionati.<br />
+Questo lo rende molto utile ma allo stesso tempo troppo dispendioso in termini di risorse impiegate e non sostenibile quando la Rete inizia a contare molti nodi con NAS che devono essere scansionati.<br />
 Inoltre l'utente non ha la possibilità - al di là della semplice condivisione SAMBA - di poter scegliere cosa condividere globalmente, e infine, se il server principale su cui funziona Ninuxoo ha problemi tutto il servizio decade.<br />
 Questo repository è un primo approccio verso la decentralizzazione necessaria a risolvere questi problemi...
 
