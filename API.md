@@ -49,37 +49,37 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
 #### Esempio di struttura del risultato
 ```jsonp
 {
-    responsen: <response number>,
-    response: <response description>,
-    q: <search terms>,
-    nresults: <number of results>,
-	nlabels: <number of result labels>,
-	searchtime: <search time>,
+    responsen: <numero di risposte>,
+    response: <descrizione delle risposte>,
+    q: <termini di ricerca>,
+    nresults: <numero di risultati>,
+	nlabels: <numero di termini trovati>,
+	searchtime: <tempo impiegato>,
     results: [
                {
-               resultlabel: <results label>,
+               resultlabel: <risultato per il termine>,
                exactresult: <exact result flag>,
-               nresults: <number of results>,
+               nresults: <numero di risultati>,
                resourcetrie: {
                            label: <label>,
-                           rank: <hierarchy rank>,
+                           rank: <gerarchia>,
                            resources: [
                                 {
-                                    uri: <resource URI>,
-                                    filename: <file name>,
-                                    filetype: <file type>
+                                    uri: <URI della risorsa (con hash)>,
+                                    filename: <nome del file>,
+                                    filetype: <tipo di file>
                                 },
                                 {
                                     uri: <resource URI>,
-                                    filename: <file name>,
-                                    filetype: <file type>
+                                    filename: <nome del file>,
+                                    filetype: <tipo di file>
                                 },
                                 ...
                            ],
                            children: [
                                 {
                                     label: <label>,
-                                    rank: <hierarchy rank>,
+                                    rank: <gerarchia>,
                                     resources [
                                        ...
                                     ],
@@ -89,7 +89,7 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
                                 },
                                 {
                                     label: <label>,
-                                    rank: <hierarchy rank>,
+                                    rank: <gerarchia>,
                                     resources {
                                        ...
                                     },
@@ -102,9 +102,9 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
                }
          },
          {
-               resultlabel: <results label>,
+               resultlabel: <risultato per il termine>,
                exactresult: <exact result flag>,
-               nresults: <number of results>,
+               nresults: <numero di risultati>,
                resourcetrie: {
                       ...
                }
