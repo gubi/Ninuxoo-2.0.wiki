@@ -3,33 +3,33 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
 
 ## Ninuxoo JSON API
 
-### Operatori per la ricerca
+### Operazioni per la ricerca
 | **Operatore** |  **Descrizione** | **URL** | ***NOTE*** |
 | :--- | :--- | :--- | :--- |
-| `exactquery` | Riporta la ricerca esatta di una stringa (ossia eseguendo un AND tra le parole esatte) in `querystring`.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**exactquery**&q=`querystring`&ip=`IP address`&filetype=`extension` ||
-| `orquery` | Return the search results that match the single exact words in *querystring*.<br />The optional parameter `ip` restricts the search to a given server IP address.<br />The optional parameter `filetype` restricts the search to a given filetype/extension. | /json.cgi?op=**orquery**&q=`querystring`&ip=`IP address`&filetype=`extension` ||
-| `likequery` | Return search results by performing variations on the words in `querystring`, limiting to no more than `word limit` words.<br />The optional parameter `ip` restricts the search to a given server IP address.<br />The optional parameter `filetype` restricts the search to a given filetype/extension. | /json.cgi?op=**likequery**&q=`querystring`&words=`word limit`&ip=`IP address`&filetype=`extension` ||
-| `query` | Return search results by applying in order the exactquery, orquery and likequery operations, trying to retrieve at least `nresults` results.<br />The optional parameter `ip` restricts the search to a given server IP address.<br />The optional parameter `filetype` restricts the search to a given filetype/extension. | /json.cgi?op=**query**&q=`querystring`&nresults=`nresults`&ip=`IP address`&filetype=`extension` | Default value of `nresults` is `200` |
-| `whatsnew` | Return the resources that have been recently discovered, trying to retrieve at least <nresults> results, but no more than `nresults` | /json.cgi?op=**whatsnew**&nresults=`nresults` | Default value for `nresults` is `200` |
-| `serverlist` | Return the list of found servers | /json.cgi?op=**serverlist** ||
+| `exactquery` | Ricerca esattamente una stringa (ossia eseguendo un AND tra le parole) nella *querystring*.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**exactquery**&q=`querystring`&ip=`IP address`&filetype=`extension` ||
+| `orquery` | Trova le parole di una stringa nella *querystring*.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**orquery**&q=`querystring`&ip=`IP address`&filetype=`extension` ||
+| `likequery` | Cerca i risultati con parole simili a quelle indicate in `querystring`, limitando le somiglianze a non più di quelle indicate in `word limit`.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**likequery**&q=`querystring`&words=`word limit`&ip=`IP address`&filetype=`extension` ||
+| `query` | Ricerca applicando in ordine gli operatori exactquery, orquery e likequery, prova ad ottenere almeno il numero di risultati indicati in `nresults`.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**query**&q=`querystring`&nresults=`nresults`&ip=`IP address`&filetype=`extension` | Default value of `nresults` is `200` |
+| `whatsnew` | Riporta le risorse che sono state scansionate di recente, prova ad ottenere almeno il numero di risultati indicati in `nresults` ma non più di quelli | /json.cgi?op=**whatsnew**&nresults=`nresults` | Il valore di default per `nresults` è `200` |
+| `serverlist` | Riporta la lista dei Ninuxoo locali trovati | /json.cgi?op=**serverlist** ||
 
-#### Other Operations
-| **Operation** |  **Description** | **URL** |
+#### Altre operazioni
+| **Operatore** |  **Descrizione** | **URL** |
 | :--- | :--- | :--- | :--- |
-| `resourcestats` | Return the total number of resources currently indexed by the Search Engine | /json.cgi?op=**resourcestats** |
-| `serverstats` | Return the total number of servers currently indexed by the Search Engine | /json.cgi?op=**serverstats** |
+| `resourcestats` | Riporta il numero di risultati attualmente indicizzati dal Motore di Ricerca | /json.cgi?op=**resourcestats** |
+| `serverstats` | Riporta il numero totale dei Ninuxoo attualmente in uso dal Motore di Ricerca | /json.cgi?op=**serverstats** |
 
-#### Other Operations (Response/Result Format)
-| **Operation** |  **Description** |
+#### Altre operazioni sui risultati
+| **Operatore** |  **Descrizione** |
 | :--- | :--- |
-| `responsen` | Response number |
-| `response` | Response description |
-| `result` | Result |
+| `responsen` | Numero di risposte |
+| `response` | Descrizione delle risposte |
+| `result` | Risultati |
 
 ***
 
-### Search Results Format
-| **Operation** | **Values** *or* **Description** |
+### Risultati delle ricerche
+| **Operatore** |  **Valori** *o* **Descrizione** |
 | :--- | :--- |
 | `response number` |  `200` = *OK*<br />`400` = *Bad request*<br />`418` = *I'm a teapot*<br />`500` = *Server error*<br />`501` = *Not implemented* |
 | `response description` | *Textual description of the response* |
@@ -43,6 +43,8 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
 | `resource URI` | *The resource's complete URI* |
 | `file name` | *The resource's file name* |
 | `file type` | *The resource's file type* |
+
+***
 
 #### Example
 ```jsonp
