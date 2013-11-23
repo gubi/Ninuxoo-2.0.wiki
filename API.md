@@ -1,8 +1,6 @@
 ***
 Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.com/ninuxorg/ninuxoo/blob/master/JsonAPI.md)
 
-## Ninuxoo JSON API
-
 ### Operazioni per la ricerca
 | **Operatore** |  **Descrizione** | **URL** | ***NOTE*** |
 | :--- | :--- | :--- | :--- |
