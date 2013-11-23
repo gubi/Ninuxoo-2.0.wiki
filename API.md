@@ -9,7 +9,7 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
 | `exactquery` | Ricerca esattamente una stringa (ossia eseguendo un AND tra le parole) nella *querystring*.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**exactquery**&q=`querystring`&ip=`IP address`&filetype=`extension` ||
 | `orquery` | Trova le parole di una stringa nella *querystring*.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**orquery**&q=`querystring`&ip=`IP address`&filetype=`extension` ||
 | `likequery` | Cerca i risultati con parole simili a quelle indicate in `querystring`, limitando le somiglianze a non più di quelle indicate in `word limit`.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**likequery**&q=`querystring`&words=`word limit`&ip=`IP address`&filetype=`extension` ||
-| `query` | Ricerca applicando in ordine gli operatori exactquery, orquery e likequery, prova ad ottenere almeno il numero di risultati indicati in `nresults`.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**query**&q=`querystring`&nresults=`nresults`&ip=`IP address`&filetype=`extension` | Default value of `nresults` is `200` |
+| `query` | Ricerca applicando in ordine gli operatori exactquery, orquery e likequery, prova ad ottenere almeno il numero di risultati indicati in `nresults`.<br />Il parametro opzionale `ip` restringe la ricerca ad un certo indirizzo IP.<br />Il parametro opzionale `filetype` restringe la ricerca ad un certo tipo di file o estensione. | /json.cgi?op=**query**&q=`querystring`&nresults=`nresults`&ip=`IP address`&filetype=`extension` | Il valore di default per `nresults` è `200` |
 | `whatsnew` | Riporta le risorse che sono state scansionate di recente, prova ad ottenere almeno il numero di risultati indicati in `nresults` ma non più di quelli | /json.cgi?op=**whatsnew**&nresults=`nresults` | Il valore di default per `nresults` è `200` |
 | `serverlist` | Riporta la lista dei Ninuxoo locali trovati | /json.cgi?op=**serverlist** ||
 
@@ -32,21 +32,21 @@ Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.
 | **Operatore** |  **Valori** *o* **Descrizione** |
 | :--- | :--- |
 | `response number` |  `200` = *OK*<br />`400` = *Bad request*<br />`418` = *I'm a teapot*<br />`500` = *Server error*<br />`501` = *Not implemented* |
-| `response description` | *Textual description of the response* |
-| `number of result labels` | *Number of set of results found* |
-| `search time` | *Time, in seconds, needed to perform the search* |
-| `results label` | *The search term or terms that yield to the following results* |
-| `exact result flag` | `true` = *`exact` result*<br />`false` = *`or` or `like` result* |
-| `number of results` | *Number of resources in the `resources` object* |
-| `label` | *The (partial) path on the server* |
-| `hierarchy rank` | *The level of the trie's hierarchy.*<br />`2` = *Server's IP/hostname*<br />`1` = *Other protocols (e.g. "smb:")* |
-| `resource URI` | *The resource's complete URI* |
-| `file name` | *The resource's file name* |
-| `file type` | *The resource's file type* |
+| `response description` | *Descrizione testuale della risorsa* |
+| `number of result labels` | *Numero di set di risultati trovati* |
+| `search time` | *Tempo, in secondi, impiegato dalla ricerca* |
+| `results label` | *Il tipo di ricerca che ha prodotto i seguenti risultati* |
+| `exact result flag` | `true` = *`exact` result*<br />`false` = *`or` o `like` result* |
+| `number of results` | *Numero di risorse nell'oggetto `resources`* |
+| `label` | *Il percorso (parziale) sul server locale* |
+| `hierarchy rank` | *Il livello di gerarchia degli alberi.* |
+| `resource URI` | *L'URI completo della risorsa (permalink)* |
+| `file name` | *Il nome del file* |
+| `file type` | *Il tipo di file* |
 
 ***
 
-#### Example
+#### Esempio di struttura del risultato
 ```jsonp
 {
     responsen: <response number>,
