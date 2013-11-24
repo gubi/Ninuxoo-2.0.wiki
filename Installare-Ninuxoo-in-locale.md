@@ -15,7 +15,8 @@ Questo applicativo richiede:
 * Condivisione SAMBA opportunamente configurata (almeno una directory in share)
 * Server Apache installato
 * PHP 5.3 o superiore installato
-* OpenSSL installato
+* OpenSSL
+* sendmail
 
 ****
 ### Prerequisito
