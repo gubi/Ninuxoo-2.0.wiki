@@ -38,7 +38,7 @@ Per maggiori informazioni vedi [[Tokens e processo di scambio chiavi tra device]
 
 ***
 ## Installazione e configurazione
-Consultare la pagina dedicata: [[Installare Ninuxoo Locale]]
+Consultare la pagina dedicata: [[Installare Ninuxoo in locale]]
 
 
 ## Licenza
