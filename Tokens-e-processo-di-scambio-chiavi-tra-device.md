@@ -21,7 +21,7 @@ Da questa configurazione viene estrapolato il token, che altro non è che la som
 Quando si fa una query a un NAS, viene fatto un controllo della presenza del token nel database dei *trusted* e se presente viene abilitata la risposta.
 
 ## Facciamo amicizia?
-![Grafico sistema di funzionamento](http://iod.io/share/ninuxoo_token_system.png)
+![Grafico sistema di funzionamento](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_token_system.png)
 
 Il meccanismo di acquisizione della fiducia tra NAS Ninuxoo si basa sullo scambio reciproco delle chiavi pubbliche RSA, generate in automatico al momento dell'installazione.<br />
 Possiamo paragonare il tutto a due persone che si conoscono e scambiano il numero di cellulare per la prima volta: il primo fa uno squillo al secondo, che poi si salva il numero.
