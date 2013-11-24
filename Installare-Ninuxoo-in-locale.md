@@ -16,7 +16,7 @@ Questo applicativo richiede:
 * Server Apache installato
 * PHP 5.3 o superiore installato
 * OpenSSL
-* sendmail
+* `sendmail` o `ssmtp` funzionanti
 
 ****
 ### Prerequisito
