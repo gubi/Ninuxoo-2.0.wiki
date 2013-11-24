@@ -28,7 +28,7 @@ Possiamo paragonare il tutto a due persone che si conoscono e scambiano il numer
 
 Lo scambio avviene quindi in 3 fasi:
 
- 1. **La macchina B comunica ad A di voler fare amicizia** *(dà il proprio numero di telefono)*<br />Per fare questo deve trasmettere la sua chiave pubblica ad **A**.<br />I dati vengono cifrati 2 volte con Blowfish: il primo livello contiene la data di inoltro, il secondo la chiave vera e propria.
+ 1. **La macchina B comunica ad A di volersi connettere** *(dà il proprio numero di telefono)*<br />Per fare questo deve trasmettere la sua chiave pubblica ad **A**.<br />I dati vengono cifrati 2 volte con Blowfish: il primo livello contiene la data di inoltro, il secondo la chiave vera e propria.
  2. **A accetta e in cambio fornisce la propria chiave pubblica e un token per B** *(fa uno squillo, dando implicitamente il proprio numero)*<br />I dati vengono cifrati con la chiave pubblica appena fornita da **B**.<br />**A** aggiunge **B** fra i suoi *trusted* in forma di "knower" (conoscente) perché la sua identità deve essere ancora verificata.
  3. **B risponde con la sua chiave pubblica e il token per A** *(conferma che il numero di telefono è il suo)*<br />I dati vengono decifrati con la chiave privata di **B**.<br />**B** reinvia ad **A** la propria chiave pubblica appena fornita e decifrata da **A**.<br />**B** aggiunge **A** fra i suoi *trusted*.
 
