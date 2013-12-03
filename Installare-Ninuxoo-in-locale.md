@@ -25,12 +25,11 @@ Per prima cosa è necessario installare il demone avahi:
 ```shell
 $ apt-get install avahi-daemon avahi-utils
 ```
-
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```shell
 $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git .
 ```
-- oppure -
+\- oppure -
 ```shell
 $ git clone https://github.com/gubi/Ninuxoo-Semantic-Decentralized.git .
 ```
