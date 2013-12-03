@@ -20,7 +20,7 @@ Questo applicativo richiede:
 * `sendmail` o `ssmtp` funzionante
 
 ****
-### Prerequisito
+### Prerequisiti
 Per prima cosa è necessario installare il demone avahi:
 ```shell
 $ apt-get install avahi-daemon avahi-utils
