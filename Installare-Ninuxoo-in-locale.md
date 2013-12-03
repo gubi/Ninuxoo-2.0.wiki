@@ -16,15 +16,21 @@ Questo applicativo richiede:
 * Server Apache installato
 * PHP 5.3 o superiore installato
 * OpenSSL
+* Avahi daemon
 * `sendmail` o `ssmtp` funzionante
 
 ****
 ### Prerequisito
-Per prima cosa è necessario scaricare e scompattare i sorgenti di questo repository:
+Per prima cosa è necessario installare il demone avahi:
+```shell
+$ apt-get install avahi-daemon avahi-utils
+```
+
+quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```shell
 $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git .
 ```
-oppure
+- oppure -
 ```shell
 $ git clone https://github.com/gubi/Ninuxoo-Semantic-Decentralized.git .
 ```
