@@ -25,7 +25,7 @@ Per prima cosa è necessario installare il demone avahi:
 ```shell
 $ apt-get install avahi-daemon avahi-utils
 ```
-- oppure - 
+\- oppure - 
 ```shell
 $ ipkg install avahi
 ```
