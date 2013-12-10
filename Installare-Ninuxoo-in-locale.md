@@ -22,19 +22,21 @@ Questo applicativo richiede:
 ****
 ### Prerequisiti
 Per prima cosa è necessario installare il demone avahi:
-```shell
+```Shell
 $ apt-get install avahi-daemon avahi-utils
 ```
 \- oppure - 
-```shell
+```Shell
 $ ipkg install avahi
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
-```shell
+```Shell
+$ cd /var/www/
 $ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git .
 ```
 \- oppure -
-```shell
+```Shell
+$ cd /var/www/
 $ git clone https://github.com/gubi/Ninuxoo-Semantic-Decentralized.git .
 ```
 
@@ -46,13 +48,13 @@ Per maggiori informazioni è possibile consultare la pagina relativa all'[instal
 
 #### Installazione manuale
 1. Generare una chiave RSA per far sì che tutte le comunicazioni asincrone vengano opportunamente cifrate:
-```shell
+```Shell
 $ openssl genrsa -out rsa_2048_priv.pem 2048
 $ openssl rsa -pubout -in rsa_2048_priv.pem -out rsa_2048_pub.pem
 ```
 2. Creare una condivisione samba con almeno una directory in share, quindi creare e modificare il file [`config.ini`](./blob/master/config.ini), con tutti i dati necessari per il funzionamento.
 3. Se si possiede una Stazione Meteorologica si vorrà fare in modo che i dati salvati nel database vengano acquisiti dall'interfaccia Meteo, quindi creare il file `common/include/conf/.db.conf` in questo modo:
-```ini
+```INI
 [database]
 host = "DATABASE HOST"
 db_name = "DATABASE NAME"
@@ -61,7 +63,7 @@ password = "PASSWORD"
 tables = "Meteo"
 ```
 4. Lanciare quindi lo script [scan.php](./blob/master/scan.php) via terminale
-```shell
+```Shell
 $ php scan.php
 ```
 oppure via browser: [http://LOCALHOST/scan.php](http://LOCALHOST/scan.php)
@@ -71,7 +73,7 @@ Questo script controlla le condivisioni SAMBA specificate nel file `config.ini`,
 ### Configurazione del crontab
 Questo passo è necessario principalmente per chi ha scelto l'installazione manuale.<br />
 Tuttavia, poiché l'installazione automatizzata non gode dei permessi di root, potrebbe essere comunque necessaria la creazione manuale del seguente cronjob:
-```shell
+```Shell
 $ crontab -e
 ```
 ```cron
