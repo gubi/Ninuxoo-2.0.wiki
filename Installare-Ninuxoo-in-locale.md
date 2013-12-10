@@ -36,6 +36,8 @@ Tutta l'operazione precedente in un comando solo:
 ```Shell
 $ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip &&
     unzip /var/www/temp.zip -d /var/www/ && mv /var/www/Ninuxoo-Semantic-Decentralized-master/* /var/www/ && rm -R /var/www/Ninuxoo-Semantic-Decentralized-master /var/www/temp.zip
+```
+
 
 Vi sono 2 modi quindi per installare la versione locale di Ninuxoo: attraverso l'installer o manualmente.
 
