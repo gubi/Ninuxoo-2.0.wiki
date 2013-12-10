@@ -21,29 +21,26 @@ Questo applicativo richiede:
 
 ****
 ### Prerequisiti
-Per prima cosa è necessario installare il demone avahi:
+Per prima cosa è necessario installare tutto il necessario:
 ```Shell
-$ apt-get install avahi-daemon avahi-utils
-```
-\- oppure - 
-```Shell
-$ ipkg install avahi
+$ apt-get install php5-common libapache2-mod-php5 php5-cli openssl avahi-daemon avahi-utils 
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```Shell
-$ cd /var/www/
-$ git clone git@github.com:gubi/Ninuxoo-Semantic-Decentralized.git .
+$ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip
+$ unzip /var/www/temp.zip -d /var/www/
+$ mv /var/www/Ninuxoo-Semantic-Decentralized-master/* /var/www/
+$ rm -R /var/www/Ninuxoo-Semantic-Decentralized-master /var/www/temp.zip
 ```
-\- oppure -
+Tutta l'operazione precedente in un comando solo:
 ```Shell
-$ cd /var/www/
-$ git clone https://github.com/gubi/Ninuxoo-Semantic-Decentralized.git .
-```
+$ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip &&
+    unzip /var/www/temp.zip -d /var/www/ && mv /var/www/Ninuxoo-Semantic-Decentralized-master/* /var/www/ && rm -R /var/www/Ninuxoo-Semantic-Decentralized-master /var/www/temp.zip
 
 Vi sono 2 modi quindi per installare la versione locale di Ninuxoo: attraverso l'installer o manualmente.
 
 #### Installazione automatizzata
-Semplicemente, basta richiamare la Pagina Principale dal proprio browser: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
+Semplicemente, basta richiamare la pagina principale dal proprio browser, inserendo l'indirizzo IP del proprio device nella barra degli indirizzi: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
 Per maggiori informazioni è possibile consultare la pagina relativa all'[installer dietro le quinte](Dietro le quinte dell'installer).
 
 #### Installazione manuale
