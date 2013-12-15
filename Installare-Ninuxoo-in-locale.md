@@ -50,7 +50,7 @@ Per maggiori informazioni è possibile consultare la pagina relativa all'[instal
 $ openssl genrsa -out rsa_2048_priv.pem 2048
 $ openssl rsa -pubout -in rsa_2048_priv.pem -out rsa_2048_pub.pem
 ```
-2. Creare e modificare il file [`common/include/conf/config.ini`](./blob/master/config.ini), con tutti i dati necessari per il funzionamento.
+2. Creare e modificare il file [`common/include/conf/config.ini`](./config.ini), con tutti i dati necessari per il funzionamento.
 3. Se si possiede una Stazione Meteorologica si vorrà fare in modo che i dati salvati nel database vengano acquisiti dall'interfaccia Meteo, quindi creare il file `common/include/conf/.db.conf` in questo modo:
 ```ini
 [database]
