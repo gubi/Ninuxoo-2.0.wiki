@@ -79,6 +79,18 @@ $ crontab -e
 00 */6 * * * root /usr/bin/php /var/www/scan.php
 ```
 
+## Annunciare il NAS via Avahi
+Poiché (come sopra) l'installazione automatizzata non gode dei permessi di root, questo passo è necessario indipendentemente dal tipo di installazione scelto.
+
+### Annunciare il servizio da installazione manuale
+
+### Annunciare il servizio da installazione automatizzata
+Copiare il file `common/include/conf/ninuxoo.service` - generato in fase di installazione - in `/etc/avahi/services/ninuxoo.service`:
+```bash
+$ sudo cp common/include/conf/ninuxoo.service /etc/avahi/services/ninuxoo.service
+$ sudo reload avahi-daemon
+```
+
 ## Note
 * Lo script [`scan.php`](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/scan.php) può essere lanciato manaualmente o via cron, come descritto sopra.
 
