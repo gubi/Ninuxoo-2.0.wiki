@@ -82,8 +82,6 @@ $ crontab -e
 ## Annunciare il NAS via Avahi
 Poiché (come sopra) l'installazione automatizzata non gode dei permessi di root, questo passo è necessario indipendentemente dal tipo di installazione scelto.
 
-### Annunciare il servizio da installazione manuale
-
 ### Annunciare il servizio da installazione automatizzata
 Copiare il file `common/include/conf/ninuxoo.service` - generato in fase di installazione - in `/etc/avahi/services/ninuxoo.service`:
 ```bash
