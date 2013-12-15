@@ -91,12 +91,3 @@ $ sudo reload avahi-daemon
 
 ## Note
 * Lo script [`scan.php`](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/scan.php) può essere lanciato manaualmente o via cron, come descritto sopra.
-
-### Note per i gestori del Server Principale
-Se si vuole che il Server controlli i listati dei NAS remoti, basterà far puntare il crawler verso il file `config.ini` per acquisire maggiori informazioni relative al NAS e ai suoi posizionamenti (per esempio sul percorso relativo ai listati delle condivisioni samba).<br />
-Lo script `scan.php` genera 3 tipi di listati:
-* `listing` (listato semplice)
-* `listing.json` (Array JSON)
-* `listing.list` (Array in forma INI)
-
-Scegliere quindi il formato preferito per il suo parsing ;)
