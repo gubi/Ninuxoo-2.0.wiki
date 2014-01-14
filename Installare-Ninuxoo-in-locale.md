@@ -23,7 +23,7 @@ Questo applicativo richiede:
 ### Prerequisiti
 Per prima cosa è necessario installare tutto il necessario:
 ```Shell
-$ apt-get install php5-common libapache2-mod-php5 php5-cli php5-curl php5-mcrypt openssl avahi-daemon avahi-utils id3v2 epub-utils
+$ apt-get install php5-common libapache2-mod-php5 php5-cli php5-curl php5-mcrypt openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```Shell
