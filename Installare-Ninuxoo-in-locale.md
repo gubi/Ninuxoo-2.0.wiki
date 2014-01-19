@@ -12,7 +12,6 @@ Questo applicativo richiede:
 </table>
 
 ##### Software
-* Condivisione SAMBA opportunamente configurata (almeno una directory in share)
 * Server Apache installato
 * PHP 5.3 o superiore installato
 * OpenSSL
@@ -23,7 +22,7 @@ Questo applicativo richiede:
 ### Prerequisiti
 Per prima cosa è necessario installare tutto il necessario:
 ```Shell
-$ apt-get install php5-common libapache2-mod-php5 php5-cli php5-curl php5-mcrypt openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat
+$ apt-get install php5-common libapache2-mod-php5 php5-cli php5-curl php5-mcrypt openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat lame
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```Shell
