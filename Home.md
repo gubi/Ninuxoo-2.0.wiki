@@ -3,7 +3,7 @@
 ## Semantic Decentralized Ninuxoo
 <center>![Ninuxoo claim](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png)</center>
 
-## Abstract
+### Abstract
 Ninuxoo 2.0 è un sistema cloud decentralizzato, in grado di gestire e sincronizzare dispositivi di storage remoti o all'interno di una stessa rete.
 Tutte le risorse con tale software possono essere collegate fra loro in una rete di fiducia (previa autorizzazione degli amministratori), e condividere informazioni riguardo ai files in condivisione.
 La caratteristica principale è il livello di anonimato anche attraverso una connessione non protetta,
