@@ -1,5 +1,5 @@
 ***
-## Dipendenze
+## Requisiti
 Questo applicativo richiede:
 ##### Hardware
 <table style="width: 100%;">
