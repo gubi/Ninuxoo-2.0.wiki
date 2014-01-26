@@ -3,8 +3,14 @@
 ## Semantic Decentralized Ninuxoo
 <center>![Ninuxoo claim](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png)</center>
 
+## Abstract
+Ninuxoo 2.0 è un sistema cloud decentralizzato, in grado di gestire e sincronizzare dispositivi di storage remoti o all'interno di una stessa rete.
+Tutte le risorse con tale software possono essere collegate fra loro in una rete di fiducia (previa autorizzazione degli amministratori), e condividere informazioni riguardo ai files in condivisione.
+La caratteristica principale è il livello di anonimato anche attraverso una connessione non protetta,
+dovuto alla completa cifratura di tutte le transazioni, che non consente l'individuazione delle risorse
+collegate tra loro.
 
-### Differenze con le altre versioni
+### Premessa
 Ninuxoo è un Motore di Ricerca e di Indicizzazione originariamente creato da [Clauz](https://github.com/cl4u2) per la [Rete Comunitaria Ninux](https://github.com/ninuxorg), ed è sviluppato su un Server centrale che esplora la Wireless Community Network in cerca di NAS da scansionare.<br />
 Questo lo rende molto utile ma allo stesso tempo troppo dispendioso in termini di risorse impiegate e non sostenibile quando la Rete inizia a contare molti nodi con NAS che devono essere scansionati.<br />
 Inoltre l'utente non ha la possibilità - al di là della semplice condivisione SAMBA - di poter scegliere cosa condividere globalmente, e infine, se il server principale su cui funziona Ninuxoo presenta dei problemi tutto il servizio può decadere.<br />
