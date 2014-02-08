@@ -28,12 +28,12 @@ quindi si può procedere scaricando e scompattando i sorgenti di questo reposito
 ```Shell
 $ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip
 $ unzip /var/www/temp.zip -d /var/www/
-$ mv /var/www/Ninuxoo-Semantic-Decentralized-master/* /var/www/
-$ rm -R /var/www/Ninuxoo-Semantic-Decentralized-master /var/www/temp.zip
+$ mv /var/www/Ninuxoo-2.0-master/* /var/www/
+$ rm -R /var/www/Ninuxoo-2.0-master /var/www/temp.zip
 ```
 Tutta la suddetta operazione in un comando solo:
 ```Shell
-$ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip && unzip /var/www/temp.zip -d /var/www/ && mv /var/www/Ninuxoo-Semantic-Decentralized-master/* /var/www/ && rm -R /var/www/Ninuxoo-Semantic-Decentralized-master /var/www/temp.zip
+$ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip && unzip /var/www/temp.zip -d /var/www/ && mv /var/www/Ninuxoo-2.0-master/* /var/www/ && rm -R /var/www/Ninuxoo-2.0-master /var/www/temp.zip
 ```
 
 
