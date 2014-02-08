@@ -4,9 +4,9 @@ Questo applicativo richiede:
 ##### Hardware
 <table style="width: 100%;">
 <tr><td><center><strong>NAS</strong></center></td><td rowspan="3"><center><small>oppure</small></center></td><td><center><strong>NAS + ARM</strong></center></td></td><td rowspan="3"><center><small>oppure</small></center></td><td><center><strong>ARM + HDD</strong></center></td></td></tr>
-<tr><td width="150"><br /><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/mainframe_64.png" alt="1 NAS" /></center><br /></td>
-<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/NAS_ARM.png" alt="NAS + ARM" /></center></td>
-<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ARM_HDD.png" alt="ARM + HDD" /></center></td>
+<tr><td width="150"><br /><center><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/mainframe_64.png" alt="1 NAS" /></center><br /></td>
+<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/NAS_ARM.png" alt="NAS + ARM" /></center></td>
+<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/ARM_HDD.png" alt="ARM + HDD" /></center></td>
 <tr>
 <td><small>Un NAS singolo</small></td><td><small>Un device ARM che controlla il NAS<br />(NAS montato in maniera permanente)</small></td><td><small>Un device ARM con<br />Hard Disk capiente collegato</small></td></tr>
 </table>
@@ -26,14 +26,14 @@ $ apt-get install php5-common libapache2-mod-php5 php5-cli php5-curl php5-mcrypt
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```Shell
-$ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip
+$ wget https://github.com/gubi/Ninuxoo-2.0/archive/master.zip -O /var/www/temp.zip
 $ unzip /var/www/temp.zip -d /var/www/
 $ mv /var/www/Ninuxoo-2.0-master/* /var/www/
 $ rm -R /var/www/Ninuxoo-2.0-master /var/www/temp.zip
 ```
 Tutta la suddetta operazione in un comando solo:
 ```Shell
-$ wget https://github.com/gubi/Ninuxoo-Semantic-Decentralized/archive/master.zip -O /var/www/temp.zip && unzip /var/www/temp.zip -d /var/www/ && mv /var/www/Ninuxoo-2.0-master/* /var/www/ && rm -R /var/www/Ninuxoo-2.0-master /var/www/temp.zip
+$ wget https://github.com/gubi/Ninuxoo-2.0/archive/master.zip -O /var/www/temp.zip && unzip /var/www/temp.zip -d /var/www/ && mv /var/www/Ninuxoo-2.0-master/* /var/www/ && rm -R /var/www/Ninuxoo-2.0-master /var/www/temp.zip
 ```
 
 
@@ -89,4 +89,4 @@ $ sudo reload avahi-daemon
 ```
 
 ## Note
-* Lo script [`scan.php`](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/scan.php) può essere lanciato manaualmente o via cron, come descritto sopra.
+* Lo script [`scan.php`](https://github.com/gubi/Ninuxoo-2.0/blob/master/scan.php) può essere lanciato manaualmente o via cron, come descritto sopra.
