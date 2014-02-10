@@ -3,10 +3,10 @@
 Questo applicativo richiede:
 #### Hardware
 <table style="width: 100%;">
-<tr><td><center><strong>NAS</strong></center></td><td rowspan="3"><center><small>oppure</small></center></td><td><center><strong>NAS + ARM</strong></center></td></td><td rowspan="3"><center><small>oppure</small></center></td><td><center><strong>ARM + HDD</strong></center></td></td></tr>
-<tr><td width="150"><br /><center><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/mainframe_64.png" alt="1 NAS" /></center><br /></td>
-<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/NAS_ARM.png" alt="NAS + ARM" /></center></td>
-<td width="250"><center><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/ARM_HDD.png" alt="ARM + HDD" /></center></td>
+<tr><td><p align="center"><strong>NAS</strong></p></td><td rowspan="3"><p align="center"><small>oppure</small></p></td><td><p align="center"><strong>NAS + ARM</strong></p></td></td><td rowspan="3"><p align="center"><small>oppure</small></p></td><td><p align="center"><strong>ARM + HDD</strong></p></td></td></tr>
+<tr><td width="150"><br /><p align="center"><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/mainframe_64.png" alt="1 NAS" /></p><br /></td>
+<td width="250"><p align="center"><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/NAS_ARM.png" alt="NAS + ARM" /></p></td>
+<td width="250"><p align="center"><img src="https://raw.github.com/gubi/Ninuxoo-2.0/master/common/media/img/ARM_HDD.png" alt="ARM + HDD" /></p></td>
 <tr>
 <td><small>Un NAS singolo</small></td><td><small>Un device ARM che controlla il NAS<br />(NAS montato in maniera permanente)</small></td><td><small>Un device ARM con<br />Hard Disk capiente collegato</small></td></tr>
 </table>
