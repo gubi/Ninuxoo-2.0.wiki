@@ -41,8 +41,8 @@ Inoltre, la configurazione apache relativa alla directory `/var/www/` dovrà ess
 <Directory /var/www/>
         Options Indexes FollowSymLinks MultiViews
         AllowOverride All
-        Order allow,deny
-        allow from all
+        Order allow, deny
+        Allow from all
 </Directory>
 ```
 soprattutto è importante la voce
