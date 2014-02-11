@@ -22,7 +22,7 @@ Questo applicativo richiede:
 # Prerequisiti
 Per prima cosa è necessario installare tutto il necessario:
 ```bash
-$ apt-get install php5-common php5-json libapache2-mod-php5 php5-cli php5-curl php5-mcrypt openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat lame
+$ sudo apt-get install php5-common php5-json libapache2-mod-php5 php5-cli php5-curl php5-mcrypt openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat lame
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```bash
@@ -30,6 +30,21 @@ $ git clone git@github.com:gubi/Ninuxoo-2.0.git /var/www/
 ```
 Da notare che è consentito il cloning solo nelle directory vuote. Per maggiori info visitare la [documentazione di git](http://git-scm.com/docs/git-clone#_options)
 
+#### Configurazione di Apache
+Poiché il sistema prevede l'uso di mod_rewite, è opportuno abilitare il relativo modulo:
+```bash
+$ sudo a2enmod rewrite
+$ sudo service apache2 restart
+```
+Inoltre, la configurazione apache relativa alla directory `/var/www` dovrà essere qualcosa di simile a:
+```config
+<Directory /var/www/>
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        allow from all
+</Directory>
+```
 
 # Installazione di Ninuxoo
 Semplicemente, basta richiamare la pagina principale dal proprio browser, inserendo l'indirizzo IP del proprio device nella barra degli indirizzi: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
@@ -44,7 +59,7 @@ Sono anche stati testati permessi `777` a tutta la directory `/var/www/` senza r
 ## Configurazione del crontab
 Poiché l'installazione automatizzata non gode dei permessi di root, potrebbe essere comunque necessaria la creazione manuale del seguente cronjob:
 ```bash
-$ crontab -e
+$ sudo crontab -e
 ```
 ```cron
 # Ninuxoo Local scan job
