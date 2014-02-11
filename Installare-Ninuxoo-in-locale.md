@@ -36,8 +36,8 @@ Poiché il sistema prevede l'uso di mod_rewite, è opportuno abilitare il relati
 $ sudo a2enmod rewrite
 $ sudo service apache2 restart
 ```
-Inoltre, la configurazione apache relativa alla directory `/var/www` dovrà essere qualcosa di simile a:
-```config
+Inoltre, la configurazione apache relativa alla directory `/var/www/` dovrà essere qualcosa di simile a:
+```conf
 <Directory /var/www/>
         Options Indexes FollowSymLinks MultiViews
         AllowOverride All
@@ -45,6 +45,12 @@ Inoltre, la configurazione apache relativa alla directory `/var/www` dovrà esse
         allow from all
 </Directory>
 ```
+soprattutto è importante la voce
+```conf
+AllowOverride All
+```
+che consente di rendere effettivamente funionante htaccess.
+
 
 # Installazione di Ninuxoo
 Semplicemente, basta richiamare la pagina principale dal proprio browser, inserendo l'indirizzo IP del proprio device nella barra degli indirizzi: un'interfaccia grafica provvederà a creare tutti i files di configurazione necessari.<br />
