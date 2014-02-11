@@ -28,8 +28,7 @@ quindi si può procedere scaricando e scompattando i sorgenti di questo reposito
 ```bash
 $ git clone git@github.com:gubi/Ninuxoo-2.0.git /var/www/
 ```
-Da notare che è consentito il cloning solo nelle directory vuote.<br />
-Per maggiori informazioni visitare la [documentazione di git](http://git-scm.com/docs/git-clone#_options)
+Da notare che, come anche riportato nella [documentazione di git](http://git-scm.com/docs/git-clone#_options), il cloning è consentito solo nelle directory vuote.
 
 #### Configurazione di Apache
 Poiché il sistema prevede l'uso di mod_rewite, è opportuno abilitare il relativo modulo:
