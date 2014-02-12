@@ -24,7 +24,7 @@ $token = md5($modulus)
 
 Quando si fa una query ad un NAS, questi controlla la presenza del token fra i suoi *trusted*, e se presente abilita la risposta.<br />
 Naturalmente, questo meccanismo risponde unicamente a query effettuate attraverso le API ufficiali e mai attraverso il token del NAS stesso.<br />
-Per maggiori informazioni seguire la pagina [[parser delle API]]
+Per maggiori informazioni seguire la pagina relativa al [[parser delle API]]
 
 ----
 ## Facciamo amicizia?
