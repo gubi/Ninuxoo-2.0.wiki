@@ -5,21 +5,28 @@ Grazie all'implementazione dei tokens è possibile mantenere un buon livello di 
 
 ## Estrapolazione dei token
 Le chiavi pubbliche RSA a 2048 bit sono strutturate in questo modo:
-```txt
+```php
 -----BEGIN PUBLIC KEY-----
-Firma X509 + Firma PEM + modulo + 'ID' + esponente
+'Firma X509' + 'Firma PEM' + 'modulo' + 'ID' + 'esponente'
 -----END PUBLIC KEY----- 
 ```
 quindi le variabili sono:
-```txt
+```php
 -----BEGIN PUBLIC KEY-----
-'MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A' . 'MIIBCgKCAQEA' . $modulus . 'ID' . $exponent
+'MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A' + 'MIIBCgKCAQEA' + $modulus + 'ID' + $exponent
 -----END PUBLIC KEY----- 
 ```
 
-Da questa configurazione viene estrapolato il token, che altro non è che la somma md5 del `$modulus` della chiave.<br />
-Quando si fa una query a un NAS, viene fatto un controllo della presenza del token nel database dei *trusted* e se presente viene abilitata la risposta.
+Da questa configurazione viene estrapolato il token, che altro non è che la somma md5 del `$modulus` della chiave.
+```php
+$token = md5($modulus)
+```
 
+Quando si fa una query ad un NAS, questi controlla la presenza del token fra i suoi *trusted*, e se presente abilita la risposta.<br />
+Naturalmente, questo meccanismo risponde unicamente a query effettuate attraverso le API ufficiali e mai attraverso il token del NAS stesso.<br />
+Per maggiori informazioni seguire la pagina [[parser delle API]]
+
+----
 ## Facciamo amicizia?
 ![Grafico sistema di funzionamento](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_token_system.png)
 
