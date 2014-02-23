@@ -26,7 +26,7 @@ $ sudo apt-get install -y apache2 git php5-common php5-json libapache2-mod-php5 
 ```
 e i moduli PEAR (passo non importante ma utile)
 ```bash
-$ sudo pear install Mail File_SearchReplace
+$ sudo pear install Mail File_SearchReplace Config_Lite-0.2.1
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```bash
