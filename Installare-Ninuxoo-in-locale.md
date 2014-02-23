@@ -22,7 +22,7 @@ Questo applicativo richiede:
 # Prerequisiti
 Per prima cosa è necessario installare tutto il necessario:
 ```bash
-$ sudo apt-get install php5-common php5-json libapache2-mod-php5 php5-cli php5-curl php5-mcrypt php-pear openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat lame
+$ sudo apt-get install -y apache2 git php5-common php5-json libapache2-mod-php5 php5-cli php5-curl php5-mcrypt php-pear openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat lame
 ```
 e i moduli PEAR (passo non importante ma utile)
 ```bash
