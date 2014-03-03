@@ -1,4 +1,4 @@
-<small>[This Wiki in English](./wiki/Home (en\))</small>
+<small>[This Wiki in English](./wiki/Home (en))</small>
 ***
 ## Semantic Decentralized Ninuxoo
 <center>![Ninuxoo claim](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png)</center>
