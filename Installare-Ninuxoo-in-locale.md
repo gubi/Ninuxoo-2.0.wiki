@@ -19,6 +19,11 @@ Questo applicativo richiede:
 * `sendmail` o `ssmtp` funzionante
 
 ****
+## Note sulla directory di Ninuxoo
+Per rendere le cose più comprensibili viene qui trattata la directory `/var/www`, ma è possibile decidere di installare e far funzionare Ninuxoo anche su un'altra directory.<br>
+In tal caso, si dovrà cambiare ogni riferimento a `/var/www` con il percorso desiderato.
+
+
 # Prerequisiti
 Per prima cosa è necessario installare tutto il necessario:
 ```bash
