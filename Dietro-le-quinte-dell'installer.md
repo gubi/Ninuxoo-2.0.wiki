@@ -20,4 +20,4 @@ Dopodiché i passi sono i seguenti:
 A questo punto verrà controllata nuovamente la presenza del file `config.ini`, ma dato che è appena stato creato, verrà visualizzata la barra della ricerca con la statistica del numero di files scansionati.
 
 ### Reset delle configurazioni
-Nel caso in cui si voglia resettare tutte le configurazioni e riavviare il setup, basterà rimuovere il file `config.ini` e procedere nuovamente con [l'installazione di Ninuxoo](Installare ninuxoo locale).
+Nel caso in cui si voglia resettare tutte le configurazioni e riavviare il setup, basterà rimuovere il file `config.ini` e procedere nuovamente con [l'installazione di Ninuxoo](Installare-Ninuxoo-in-locale).
