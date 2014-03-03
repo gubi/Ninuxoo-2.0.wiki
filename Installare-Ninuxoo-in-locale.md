@@ -37,7 +37,9 @@ Da notare che, come anche riportato nella [documentazione di git](http://git-scm
 <br />
 
 ### Configurazione di Apache
-Poiché il sistema prevede l'uso di mod_rewite, è opportuno abilitare il relativo modulo:
+Ninuxoo usa un sistema di gestione delle page *path-like*, ovvero simile ai percorsi delle directory.<br>
+Questo è possibile grazie ad Apache e il suo url-rewriting.<br>
+È necessario quindi abilitare il relativo modulo:
 ```bash
 $ sudo a2enmod rewrite
 $ sudo service apache2 restart
@@ -55,7 +57,7 @@ soprattutto è importante la voce
 ```conf
 AllowOverride All
 ```
-che consente di rendere effettivamente funionante htaccess.
+che consente di rendere effettivamente funionante `.htaccess`.
 
 
 # Installazione di Ninuxoo
