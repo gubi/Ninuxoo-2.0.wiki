@@ -23,6 +23,8 @@ La classe effettua una ricerca usando le API ufficiali di Wikipedia, e con il pr
 
 Di default il risultato verrà esportato in formato `jsonp`
 
+<br>
+
 #### Cambiare il formato di esportazione
 | **Operatore** | **Descrizione** | **URL** | **note** |
 | :--- | :--- | :--- | :--- | :--- |
