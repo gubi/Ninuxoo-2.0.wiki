@@ -43,4 +43,6 @@ Di default il risultato verrà esportato in formato `jsonp`
 #### Cambiare l'output del debug
 | **Operatore** | **Descrizione** | **URL** | **Note** |
 | :--- | :--- | :--- | :--- | :--- |
-| `array` | Visualizza la struttura dell'array | <tt>./API/Semantic_data/?contesto=titolo&**format**=*array*</tt> | *default* |
+| `array` | Visualizza solo i risultati semantici sotto forma di array | <tt>./API/Semantic_data/?contesto=titolo&debug=true&**output**=*array*</tt> | |
+| `object` | Visualizza solo i risultati semantici sotto forma di oggetto | <tt>./API/Semantic_data/?contesto=titolo&debug=true&**output**=*object*</tt> | |
+| `all` | Visualizza i risultati semantici sia sotto forma di oggetto che di array | <tt>./API/Semantic_data/?contesto=titolo&debug=true&**output**=*all*</tt> | *default* |
