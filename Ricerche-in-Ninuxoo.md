@@ -1,4 +1,4 @@
-[&lsaquo; API](API)
+[&lsaquo; Elenco delle API](API)
 ***
 Questa pagina è stata tradotta dalle [API ufficiali di Ninuxoo](https://github.com/ninuxorg/ninuxoo/blob/master/JsonAPI.md)
 
