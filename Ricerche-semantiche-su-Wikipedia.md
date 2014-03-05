@@ -16,16 +16,17 @@ La classe effettua una ricerca usando le API ufficiali di Wikipedia, e con il pr
 #### Contesto
 | **Operatore** | **Descrizione** | **URL** |
 | :--- | :--- | :--- | :--- |
-| `album` | Ricerca il titolo dell'album musicale indicato  | <tt>./API/Semantic_data/?**album**=*titolo*</tt> |
-| `book` | Ricerca il titolo del libro indicato  | <tt>./API/Semantic_data/?**book**=*titolo*</tt> |
-| `film` | Ricerca il titolo del film indicato  | <tt>./API/Semantic_data/?**film**=*titolo*</tt> |
-| `person` | Ricerca il nome dell'artista o personaggio indicato  | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
+| `album` | Ricerca il titolo dell'album musicale indicato | <tt>./API/Semantic_data/?**album**=*titolo*</tt> |
+| `book` | Ricerca il titolo del libro indicato | <tt>./API/Semantic_data/?**book**=*titolo*</tt> |
+| `film` | Ricerca il titolo del film indicato | <tt>./API/Semantic_data/?**film**=*titolo*</tt> |
+| `person` | Ricerca il nome dell'artista o personaggio indicato | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
 
-Di default verrà riportato il risultato in formato `json`
+Di default il risultato verrà esportato in formato `jsonp`
 
-#### Cambiare il formato di output
-| **Operatore** | **Descrizione** | **URL** |
-| :--- | :--- | :--- | :--- |
-| `array` | Visualizza la struttura dell'array  | <tt>./API/Semantic_data/?**album**=*titolo*</tt> |
-| `json` | Ricerca il titolo del libro indicato  | <tt>./API/Semantic_data/?**book**=*titolo*</tt> |
-| `html` | Ricerca il nome dell'artista o personaggio indicato  | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
+#### Cambiare il formato di esportazione
+| **Operatore** | **Descrizione** | **URL** | **note** |
+| :--- | :--- | :--- | :--- | :--- |
+| `array` | Visualizza la struttura dell'array | <tt>./API/Semantic_data/?contesto=titolo&**format**=*array*</tt> | |
+| `json` | Esporta in json | <tt>./API/Semantic_data/?contesto=titolo&**format**=*json*</tt> | |
+| `jsonp` | Esporta in json (leggibile) | <tt>./API/Semantic_data/?contesto=titolo&**format**=*json*</tt> | *default* |
+| `html` | Esporta in html | <tt>./API/Semantic_data/?contesto=titolo&**format**=*html*</tt> | |
