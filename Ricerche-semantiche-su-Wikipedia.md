@@ -28,5 +28,5 @@ Di default il risultato verrà esportato in formato `jsonp`
 | :--- | :--- | :--- | :--- | :--- |
 | `array` | Visualizza la struttura dell'array | <tt>./API/Semantic_data/?contesto=titolo&**format**=*array*</tt> | |
 | `json` | Esporta in json | <tt>./API/Semantic_data/?contesto=titolo&**format**=*json*</tt> | |
-| `jsonp` | Esporta in json (leggibile) | <tt>./API/Semantic_data/?contesto=titolo&**format**=*json*</tt> | *default* |
+| `jsonp` | Esporta in json (leggibile) | <tt>./API/Semantic_data/?contesto=titolo&**format**=*jsonp*</tt> | *default* |
 | `html` | Esporta in html | <tt>./API/Semantic_data/?contesto=titolo&**format**=*html*</tt> | |
