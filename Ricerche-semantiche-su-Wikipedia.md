@@ -12,8 +12,8 @@ La classe effettua una ricerca usando le API ufficiali di Wikipedia, e con il pr
 * Film
 * Personaggi storici o di fama
 
-A seguire i parametri da usare nelle richieste:
-
+### Fare una ricerca
+#### Contesto
 | **Operatore** | **Descrizione** | **URL** |
 | :--- | :--- | :--- | :--- |
 | `album` | Ricerca il titolo dell'album musicale indicato  | <tt>./API/Semantic_data/?**album**=*titolo*</tt> |
@@ -21,4 +21,11 @@ A seguire i parametri da usare nelle richieste:
 | `film` | Ricerca il titolo del film indicato  | <tt>./API/Semantic_data/?**film**=*titolo*</tt> |
 | `person` | Ricerca il nome dell'artista o personaggio indicato  | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
 
-Di default verrà riportato il risultato in formato `json`.
+Di default verrà riportato il risultato in formato `json`
+
+#### Cambiare il formato di output
+| **Operatore** | **Descrizione** | **URL** |
+| :--- | :--- | :--- | :--- |
+| `array` | Visualizza la struttura dell'array  | <tt>./API/Semantic_data/?**album**=*titolo*</tt> |
+| `json` | Ricerca il titolo del libro indicato  | <tt>./API/Semantic_data/?**book**=*titolo*</tt> |
+| `html` | Ricerca il nome dell'artista o personaggio indicato  | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
