@@ -27,7 +27,25 @@ In tal caso, si dovrà cambiare ogni riferimento a `/var/www` con il percorso de
 # Prerequisiti
 Per prima cosa è necessario installare tutto il necessario:
 ```bash
-$ sudo apt-get install -y apache2 git php5-common php5-json libapache2-mod-php5 php5-cli curl php5-curl php5-mcrypt php-pear openssl avahi-daemon avahi-utils id3v2 epub-utils graphicsmagick-imagemagick-compat lame convert
+$ sudo apt-get install -y
+  apache2
+  git
+  php5-common
+  php5-json
+  libapache2
+  mod-php5
+  php5-cli
+  curl php5-curl
+  mcrypt php5-mcrypt
+  php-pear
+  openssl
+  avahi-daemon
+  avahi-utils
+  id3v2
+  epub-utils
+  graphicsmagick-imagemagick-compat
+  lame
+  convert
 ```
 e i moduli PEAR
 ```bash
