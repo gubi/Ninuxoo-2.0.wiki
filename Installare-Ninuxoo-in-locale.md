@@ -41,7 +41,7 @@ Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti p
 | **[ID3 tag version 2.3.0](http://id3.org/id3v2.3.0)** | *Estrae metadati da files multimediali* | `id3v2` ||
 | **[LAME encoder](http://lame.sourceforge.net/)** | *Encoder per i files audio MPEG* |  `lame` ||
 | **[MCrypt](http://mcrypt.sourceforge.net/)** | *Libreria di crittografia* | `mcrypt` | `php5-mcrypt` |
-| *[JSON](http://json.org/)** | *Formato di interscambio dati* | | `php5-json` |
+| **[JSON](http://json.org/)** | *Formato di interscambio dati* | | `php5-json` |
 | **[PEAR - PHP Extension and Application Repository](http://pear.php.net/)** | *Framework di componenti PHP* | | `php-pear` |
 
 Digitare perciò il seguente comando per installarli tutti insieme: 
