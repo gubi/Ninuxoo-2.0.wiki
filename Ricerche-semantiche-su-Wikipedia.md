@@ -49,3 +49,16 @@ Di default il risultato verrà esportato in formato `json`
 | `array` | Visualizza solo i risultati semantici sotto forma di array | <tt>./API/Semantic_data/?contesto=titolo&debug=true&**output**=*array*</tt> | |
 | `object` | Visualizza solo i risultati semantici sotto forma di oggetto | <tt>./API/Semantic_data/?contesto=titolo&debug=true&**output**=*object*</tt> | |
 | `all` | Visualizza i risultati semantici sia sotto forma di oggetto che di array | <tt>./API/Semantic_data/?contesto=titolo&debug=true&**output**=*all*</tt> | *default* |
+
+### Usare la classe di codice
+Seguire il seguente esempio:
+```php
+require_once("get_semantic_data.class.php");
+$semantic_data = new semantic_data();
+	// As example
+	$semantic_data->output("html");
+	$semantic_data->format("array");
+$semantic_data->person(rawurldecode($_GET["thing"]));
+// Set "false" if you want the output in a variable or nothing if you want to print directly
+$result = $semantic_data->export(false);
+```
