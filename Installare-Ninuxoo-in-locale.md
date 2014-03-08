@@ -29,29 +29,26 @@ Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti p
 
 | **Programma** | **Descrizione** | **Pacchetto/i** | **Modulo php** |
 | :--- | :--- | :--- | :--- |
-| ***Apache*** | *Il Server su cui funziona Ninuxoo* | `apache2 libapache2` ||
-| **[Avahi](http://www.avahi.org/)** | *Il motore MDNS che consente l'interazione tra i devices* | `avahi-daemon avahi-utils` ||
+| **[Apache](http://www.apache.org/)** | *Server HTTP* | `apache2 libapache2` ||
+| **[Avahi](http://www.avahi.org/)** | *Motore [MDNS](http://en.wikipedia.org/wiki/Multicast_DNS) ([Zeroconf](http://it.wikipedia.org/wiki/Zeroconf))* | `avahi-daemon avahi-utils` ||
 | **[Convert](http://www.imagemagick.org/script/convert.php)** | *Opera sulle immagini. Utile per generare le anteprime dei documenti pdf* | `convert` ||
 | **[cURL](http://curl.haxx.se/)** | *"Browser" a riga di comando* | `curl` | `php5-curl` |
 | **[Epub tools](http://hackage.haskell.org/package/epub-metadata)** | *Utilità per operare su documenti epub* | `epub-utils` ||
 | **[git](http://git-scm.com/)** | *Sistema di controllo versione* | `git` ||
 | **[GraphicsMagick](http://www.graphicsmagick.org/index.html)** | *Coltellino svizzero per operare sulle immagini* |`graphicsmagick-imagemagick-compat` ||
 | **[OpenSSL](https://www.openssl.org/)** | *Libreria di crittografia* | `openssl` ||
-| **[PHP](http://www.php.net/)** | *Linguaggio di programmazione con cui funziona Ninuxoo* | `php5 php5-common php5-cli mod-php5` ||
+| **[PHP](http://www.php.net/)** | *Linguaggio di programmazione necessario al funzionamento di Ninuxoo* | `php5 mod-php5` | `php5-common php5-cli` |
 | **[ID3 tag version 2.3.0](http://id3.org/id3v2.3.0)** | *Estrae metadati da files multimediali* | `id3v2` ||
 | **[LAME encoder](http://lame.sourceforge.net/)** | *Encoder per i files audio MPEG* |  `lame` ||
-* mcrypt
-
-* 
-* php5-json
-* php5-mcrypt
-* php-pear
+| **[MCrypt](http://mcrypt.sourceforge.net/)** | *Libreria di crittografia* | `mcrypt` | `php5-mcrypt` |
+| *[JSON](http://json.org/)** | *Formato di interscambio dati* | | `php5-json` |
+| **[PEAR - PHP Extension and Application Repository](http://pear.php.net/)** | *Framework di componenti PHP* | | `php-pear` |
 
 Digitare perciò il seguente comando per installarli tutti insieme: 
 ```bash
 $ sudo apt-get install -y apache2 avahi-daemon avahi-utils libapache2 convert curl epub-utils git graphicsmagick-imagemagick-compat id3v2 lame mcrypt mod-php5 openssl php5-cli php5-common php5-curl php5-json php5-mcrypt php-pear
 ```
-e i moduli PEAR
+quindi proseguire con i moduli PEAR
 ```bash
 $ sudo pear install Config_Lite-0.2.1 File_SearchReplace Mail
 ```
