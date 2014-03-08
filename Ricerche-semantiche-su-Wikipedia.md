@@ -11,6 +11,7 @@ La classe effettua una ricerca usando le API ufficiali di Wikipedia, e con il pr
 * Album musicali
 * Film
 * Personaggi storici o di fama
+* Cose o oggetti
 
 ### Fare una ricerca
 #### Contesto
@@ -19,9 +20,11 @@ La classe effettua una ricerca usando le API ufficiali di Wikipedia, e con il pr
 | `album` | Ricerca il titolo dell'album musicale indicato | <tt>./API/Semantic_data/?**album**=*titolo*</tt> |
 | `book` | Ricerca il titolo del libro indicato | <tt>./API/Semantic_data/?**book**=*titolo*</tt> |
 | `film` | Ricerca il titolo del film indicato | <tt>./API/Semantic_data/?**film**=*titolo*</tt> |
-| `person` | Ricerca il nome dell'artista o personaggio indicato | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
+| `person` | Ricerca il nome dell'artista o personaggio | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
+| `thing` | Ricerca il nome di un oggetto o di una cosa | <tt>./API/Semantic_data/?**person**=*titolo*</tt> |
 
-Di default il risultato verrà esportato in formato `jsonp`
+Nota: le query di ricerca possono essere concatenate.<br>
+Di default il risultato verrà esportato in formato `json`
 
 <br>
 
