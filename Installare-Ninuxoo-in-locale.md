@@ -30,7 +30,7 @@ Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti p
 | **Programma** | **Descrizione** | **Pacchetto/i** | **Modulo php** |
 | :--- | :--- | :--- | :--- |
 | **[Apache](http://www.apache.org/)** | *Server HTTP* | `apache2 libapache2` ||
-| **[Avahi](http://www.avahi.org/)** | *Motore [MDNS](http://en.wikipedia.org/wiki/Multicast_DNS) ([Zeroconf](http://it.wikipedia.org/wiki/Zeroconf))* | `avahi-daemon avahi-utils` ||
+| **[Avahi](http://www.avahi.org/)** | *Protocollo [MDNS](http://en.wikipedia.org/wiki/Multicast_DNS) ([Zeroconf](http://it.wikipedia.org/wiki/Zeroconf))* | `avahi-daemon avahi-utils` ||
 | **[Convert](http://www.imagemagick.org/script/convert.php)** | *Opera sulle immagini. Utile per generare le anteprime dei documenti pdf* | `convert` ||
 | **[cURL](http://curl.haxx.se/)** | *"Browser" a riga di comando* | `curl` | `php5-curl` |
 | **[Epub tools](http://hackage.haskell.org/package/epub-metadata)** | *Utilità per operare su documenti epub* | `epub-utils` ||
