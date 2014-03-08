@@ -32,18 +32,17 @@ Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti p
 | ***Apache*** | *Il Server su cui funziona Ninuxoo* | `apache2 libapache2` ||
 | **[Avahi](http://www.avahi.org/)** | *Il motore MDNS che consente l'interazione tra i devices* | `avahi-daemon avahi-utils` ||
 | **[Convert](http://www.imagemagick.org/script/convert.php)** | *Opera sulle immagini. Utile per generare le anteprime dei documenti pdf* | `convert` ||
-| **[cURL](http://curl.haxx.se/)** | *"Browser" a riga di comando* | `curl` ||
+| **[cURL](http://curl.haxx.se/)** | *"Browser" a riga di comando* | `curl` | `php5-curl` |
 | **[Epub tools](http://hackage.haskell.org/package/epub-metadata)** | *Utilità per operare su documenti epub* | `epub-utils` ||
 | **[git](http://git-scm.com/)** | *Sistema di controllo versione* | `git` ||
 | **[GraphicsMagick](http://www.graphicsmagick.org/index.html)** | *Coltellino svizzero per operare sulle immagini* |`graphicsmagick-imagemagick-compat` ||
-* id3v2
-* lame
+| **[OpenSSL](https://www.openssl.org/)** | *Libreria di crittografia* | `openssl` ||
+| **[PHP](http://www.php.net/)** | *Linguaggio di programmazione con cui funziona Ninuxoo* | `php5 php5-common php5-cli mod-php5` ||
+| **[ID3 tag version 2.3.0](http://id3.org/id3v2.3.0)** | *Estrae metadati da files multimediali* | `id3v2` ||
+| **[LAME encoder](http://lame.sourceforge.net/)** | *Encoder per i files audio MPEG* |  `lame` ||
 * mcrypt
-* mod-php5
-* openssl
-* php5-cli
-* php5-common
-* php5-curl
+
+* 
 * php5-json
 * php5-mcrypt
 * php-pear
