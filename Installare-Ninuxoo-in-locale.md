@@ -25,31 +25,35 @@ In tal caso, si dovrà cambiare ogni riferimento a `/var/www` con il percorso de
 
 
 # Prerequisiti
-Per prima cosa è necessario installare tutto il necessario:
+Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti pacchetti (in ordine alfabetico):
+* apache2
+* avahi-daemon
+* avahi-utils
+* libapache2
+* convert
+* curl
+* epub-utils
+* git
+* graphicsmagick-imagemagick-compat
+* id3v2
+* lame
+* mcrypt
+* mod-php5
+* openssl
+* php5-cli
+* php5-common
+* php5-curl
+* php5-json
+* php5-mcrypt
+* php-pear
+
+Digitare perciò il seguente comando per installarli tutti insieme: 
 ```bash
-$ sudo apt-get install -y
-  apache2
-  git
-  php5-common
-  php5-json
-  libapache2
-  mod-php5
-  php5-cli
-  curl php5-curl
-  mcrypt php5-mcrypt
-  php-pear
-  openssl
-  avahi-daemon
-  avahi-utils
-  id3v2
-  epub-utils
-  graphicsmagick-imagemagick-compat
-  lame
-  convert
+$ sudo apt-get install -y apache2 avahi-daemon avahi-utils libapache2 convert curl epub-utils git graphicsmagick-imagemagick-compat id3v2 lame mcrypt mod-php5 openssl php5-cli php5-common php5-curl php5-json php5-mcrypt php-pear
 ```
 e i moduli PEAR
 ```bash
-$ sudo pear install Mail File_SearchReplace Config_Lite-0.2.1
+$ sudo pear install Config_Lite-0.2.1 File_SearchReplace Mail
 ```
 quindi si può procedere scaricando e scompattando i sorgenti di questo repository:
 ```bash
