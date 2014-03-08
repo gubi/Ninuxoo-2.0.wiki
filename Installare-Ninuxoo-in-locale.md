@@ -25,16 +25,17 @@ In tal caso, si dovrà cambiare ogni riferimento a `/var/www` con il percorso de
 
 
 # Prerequisiti
-Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti pacchetti (in ordine alfabetico):
-* apache2
-* avahi-daemon
-* avahi-utils
-* libapache2
-* convert
-* curl
-* epub-utils
-* git
-* graphicsmagick-imagemagick-compat
+Per prima cosa è necessario installare tutto il necessario, ovvero i seguenti programmi:
+
+| **Programma** | **Descrizione** | **Pacchetto/i** | **Modulo php** |
+| :--- | :--- | :--- | :--- |
+| ***Apache*** | *Il Server su cui funziona Ninuxoo* | `apache2 libapache2` ||
+| ***Avahi*** | *Il motore MDNS che consente l'interazione tra i devices* | `avahi-daemon avahi-utils` ||
+| ***Convert*** | *Converte documenti pdf. Utile per generare le anteprime dei documenti* | `convert` ||
+| ***[cURL](http://curl.haxx.se/)*** | *"Browser" a riga di comando* | `curl` ||
+| ***[Epub tools](http://hackage.haskell.org/package/epub-metadata)*** | *Utilità per operare su documenti epub* | `epub-utils` ||
+| ***[git](http://git-scm.com/)*** | *Sistema di controllo versione* | `git` ||
+| ***[GraphicsMagick](http://www.graphicsmagick.org/index.html)*** | *Coltellino svizzero per operare sulle immagini* |`graphicsmagick-imagemagick-compat` ||
 * id3v2
 * lame
 * mcrypt
