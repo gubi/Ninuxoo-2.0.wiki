@@ -58,7 +58,7 @@ $semantic_data = new semantic_data();
 	// As example
 	$semantic_data->output("html");
 	$semantic_data->format("array");
-$semantic_data->person(rawurldecode($_GET["thing"]));
-// Set "false" if you want the output in a variable or nothing if you want to print directly
+$semantic_data->thing(rawurldecode($_GET["thing"]));
+// Set "false" if you want the output in a variable or nothing if you want to print to screen directly
 $result = $semantic_data->export(false);
 ```
