@@ -1,11 +1,11 @@
+**Guides** 
 * [[Installare Ninuxoo in locale]]
 * [[Dietro le quinte dell'installer]]
 * [[Tokens e processo di scambio chiavi tra device]]
 
-<p style="text-align: right;">**API**</p>
+**API**
 * [[Ricerche in Ninuxoo]]
 * [[Ricerche semantiche su Wikipedia]]
 
-**Resources**
-* [[API]]
+**Resources & examples**
 * [[config.ini]]
