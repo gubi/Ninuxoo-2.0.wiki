@@ -2,7 +2,7 @@
 * [[Dietro le quinte dell'installer]]
 * [[Tokens e processo di scambio chiavi tra device]]
 
-**API**
+<p style="text-align: right;">**API**</p>
 * [[Ricerche in Ninuxoo]]
 * [[Ricerche semantiche su Wikipedia]]
 
