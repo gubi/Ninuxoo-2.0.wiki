@@ -1,5 +1,3 @@
-<small>[This Wiki in English](./wiki/Home (en))</small>
-***
 ## Semantic Decentralized Ninuxoo
 <p align="center"><img src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png" alt="Ninuxoo claim" /></p>
 
