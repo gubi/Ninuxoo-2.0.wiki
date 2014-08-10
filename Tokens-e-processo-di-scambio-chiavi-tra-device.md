@@ -35,7 +35,8 @@ Possiamo paragonare il tutto a due persone che si conoscono e scambiano il numer
 
 Lo scambio avviene quindi in 3 fasi:
 
- 1. **La macchina B comunica ad A di volersi connettere** *(dà il proprio numero di telefono)*<br />Per fare questo l'operazione deve essere *lanciata* dal suo proprietario, così il NAS **B** trasmette la propria chiave pubblica RSA ad **A** e il fingerprint PGP del proprietario.<br />I dati vengono cifrati 2 volte con Blowfish: il primo livello contiene la data di inoltro, il secondo la chiave vera e propria e il fingerprint PGP del proprietario.
+ 1. **La macchina B comunica ad A di volersi connettere**<br />*Nell'esempio
+:  **B*** *fornisce il proprio numero di telefono*<br /><br />Per fare questo l'operazione deve essere *lanciata* dal suo proprietario, così il NAS **B** trasmette la propria chiave pubblica RSA ad **A** e il fingerprint PGP del proprietario.<br />I dati vengono cifrati 2 volte con Blowfish: il primo livello contiene la data di inoltro, il secondo la chiave vera e propria e il fingerprint PGP del proprietario.
  2. **A accetta e in cambio fornisce la propria chiave pubblica e un token per B** *(fa uno squillo, dando implicitamente il proprio numero)*<br />**A** decifra il pacchetto ricevuto e aggiunge **B** fra i suoi *trusted* in forma di "knower" (conoscente) perché la sua identità deve essere ancora verificata.<br />Risponde così a **B** con la sua chiave pubblica RSA e il token, cifrando il tutto con la chiave pubblica di **B** appena fornita.<br />
  3. **B risponde con la sua chiave pubblica e il token per A** *(conferma che il numero di telefono è il suo)*<br />I dati vengono decifrati con la chiave privata di **B**.<br />**B** reinvia ad **A** la propria chiave pubblica appena fornita e decifrata da **A**.<br />**B** aggiunge **A** fra i suoi *trusted* e lo comunica via mail al proprietario.
 
