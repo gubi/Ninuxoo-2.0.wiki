@@ -1,22 +1,58 @@
-<small>[This Wiki in Italian](./)</small>
+<small>[Leggi in Italiano](https://github.com/gubi/Ninuxoo-2.0/wiki)</small>
 ***
-# Semantic Decentralized Ninuxoo
-![Ninuxoo claim](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png)
+<h1 align="center">Semantic Decentralized Ninuxoo</h1>
+<p align="center">
+<img alt="Ninuxoo claim" src="https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_claim.png"><br />
+</p>
+Beta version
+<br/>
+<hr />
+<br/>
 
-This is a beta version of the new Ninuxoo Search Engine.<br />
-Ninuxoo is a Search Engine and Indexer made by [Clauz](https://github.com/cl4u2) for the [Ninux Wireless Community Network](https://github.com/ninuxorg).
+## .preamble
+### What is Ninuxoo
+[Ninuxoo](http://ninux.org/NinuXoo) is a local search engine and file indexer made by [Clauz](https://github.com/cl4u2) for the [Ninux Wireless Community Network](https://github.com/ninuxorg)
 
-## Difference with other versions
-The primary version of Ninuxoo, explore the Wireless Comunity Network from a centralized Server in search of NAS to be scanned.<br />
-This application is much useful but lot expensive and not sustainable when the network counts a lot of nodes and NAS to be scanned.<br />
-Thus this is a first decentralized approach to solve this issue...
+<br />
 
-## Working principle
-Most NAS has a preinstalled Server software - sometimes also in light version - that can solve the main efficiency problem: the scanning of files.<br />
-Therefore, why not leave them this tiring work?
+### What's the difference with previous versions
+The [first Ninuxoo](https://github.com/cl4u2/ninuxoo) version is a centralized Server application, which widely explore an indexed Wireless Comunity Network (IPV4 blocks `192.168/16`, `172.16/12`  and `10/8`), searching (machine-by-machine) resources to scan.<br />
+**This application is very useful and stimulate neighbors/community relations, also between rural areas.**<br />**Great Job!**<br />
+<br />
 
-In this way, local servers periodically scan itself and export the tree list in `https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/API` directory, so the Main Server need only to load a siple text file: no more remote directory-tree recursion!.<br />
-Obviously, owners of the decentralized NAS are also encouraged to use the local version of Ninuxoo because first is also a "personal" search engine, and then with the plugins like the local Meteo map, which works also without Meteo Station sensors.
+But there's a little problem:<br /> it's very very energy expensive, after pressing `RETURN` your local machine will look like a local Nuclear Reactor Core...<br />
+
+<p align="center">
+<img width="460" height="300" src="https://memegenerator.net/img/instances/65063901/burn-it-you-should-burn-the-server.jpg">
+</p>
+
+<br />
+
+Not sustainable when a Network contains a lot of resources to scan periodicly...
+
+<br />
+
+## Semantic Decentralized Ninuxoo
+### Working principle
+This Ninuxoo version is a decentralized approach to solve this issue...
+Most NAS devices have a preinstalled Server software that can easily provide their tree-list on-demand.<br />
+Therefore, why not leave them this "tiring" work?
+
+In this way, remote servers can periodically scan itself and export the tree-list in [API directory](https://github.com/gubi/Ninuxoo-Semantic-Decentralized/blob/master/API), so the Main Server will need only to load a simple text file:<br />
+**stop scanning remote directories, just agreed machines to share their indexes!**<br />
+<br />
+Obviously, decentralized owners are also encouraged to install and use their local Ninuxoo version, because:<br />
+1. Is a personal, local network search and archive engine
+2. Is customizable with plugins like a local Meteo map, which works also with Meteo Station sensors (`UPDATE 2021-02-19` - "and also with smart devices")...
+3. Resources through network can share resources though their-self, with a basic RSA key-pairing (`UPDATE 2021-02-19` - "can now exchange through crypto-coins")<br />
+   See [the Tokens and keys description (in italian)](https://github.com/gubi/Ninuxoo-2.0/wiki/Tokens-e-processo-di-scambio-chiavi-tra-device)
+   ![Grafico sistema di funzionamento](https://raw.github.com/gubi/Ninuxoo-Semantic-Decentralized/master/common/media/img/ninuxoo_token_system.png)
+
+<br />
+<hr />
+<br />
+
+# Documentation
 
 ## Istalling and configuring
 First you need to clone this repo:
